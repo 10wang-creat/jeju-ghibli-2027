@@ -2,764 +2,510 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>濟州吉卜力｜2027.01.16–18</title>
-<meta name="description" content="濟州島三天兩夜自駕行程：海女文化、萬丈窟、松堂童話村的官方吉卜力展。2027/1/16–18，兩人同行，全程集中東部與濟州市。">
+<meta name="description" content="濟州島三天兩夜自駕行程：海女文化、萬丈窟、松堂童話村的官方吉卜力展。2027/1/16–18，兩人同行。">
 <link rel="canonical" href="https://10wang-creat.github.io/jeju-ghibli-2027/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="濟州吉卜力三日">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:url" content="https://10wang-creat.github.io/jeju-ghibli-2027/">
 <meta property="og:title" content="濟州吉卜力｜2027.01.16–18">
-<meta property="og:description" content="濟州島三天兩夜自駕行程：海女文化、萬丈窟、松堂童話村的官方吉卜力展。2027/1/16–18，兩人同行，全程集中東部與濟州市。">
+<meta property="og:description" content="濟州島三天兩夜自駕行程：海女文化、萬丈窟、松堂童話村的官方吉卜力展。">
 <meta property="og:image" content="https://10wang-creat.github.io/jeju-ghibli-2027/assets/manjanggul.jpg">
-<meta property="og:image:alt" content="萬丈窟熔岩洞內部，照明燈沿著熔岩通道往深處延伸">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="濟州吉卜力｜2027.01.16–18">
-<meta name="twitter:description" content="濟州島三天兩夜自駕行程：海女文化、萬丈窟、松堂童話村的官方吉卜力展。2027/1/16–18，兩人同行，全程集中東部與濟州市。">
-<meta name="twitter:image" content="https://10wang-creat.github.io/jeju-ghibli-2027/assets/manjanggul.jpg">
-<meta name="theme-color" content="#34435E">
+<meta name="theme-color" content="#E2F1E7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#34435E;
-  --navy-soft:#4B5B78;
-  --sage:#9DB6A8;
-  --mint:#A9D7BC;
-  --lavender:#BBADD8;
-  --wisteria:#8981C2;
-  --mist:#AAC9E8;
-  --sea:#6D93C8;
-  --pearl:#F0EEF3;
-  --paper:#F7F6F9;
-  --line:rgba(52,67,94,.16);
-  --serif:"Noto Serif TC",serif;
-  --sans:"Noto Sans TC",system-ui,sans-serif;
-}
-*{box-sizing:border-box;}
-body{
-  margin:0;background:var(--paper);color:var(--navy);
-  font-family:var(--sans);font-weight:300;line-height:1.85;
-  -webkit-font-smoothing:antialiased;
-}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px;}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.4;margin:0;}
-/* ---------- hero ---------- */
-.hero{padding:88px 0 56px;text-align:center;}
-.eyebrow{
-  font-size:.78rem;letter-spacing:.32em;color:var(--wisteria);
-  text-transform:uppercase;margin-bottom:22px;
-}
-.hero h1{font-size:clamp(2.1rem,6vw,3.3rem);letter-spacing:.04em;}
-.hero h1 em{font-style:normal;color:var(--sage);}
-.hero .sub{margin-top:18px;font-size:1.02rem;color:var(--navy-soft);}
-.status{
-  display:inline-block;margin-top:26px;padding:7px 20px;
-  border:1px solid var(--line);border-radius:999px;
-  background:#fff;font-size:.82rem;letter-spacing:.1em;color:var(--navy-soft);
-}
-.status b{color:var(--wisteria);font-weight:500;}
-/* ---------- flights ---------- */
-.flights{
-  margin:34px auto 0;max-width:520px;background:#fff;
-  border:1px solid var(--line);border-radius:3px;padding:20px 24px;
-}
-.leg{display:flex;align-items:center;gap:16px;padding:9px 0;font-size:.9rem;}
-.leg + .leg{border-top:1px solid var(--line);}
-.leg .t{font-family:var(--serif);font-size:1.06rem;letter-spacing:.03em;}
-.leg .arrow{flex:1;height:1px;background:var(--line);position:relative;}
-.leg .arrow span{
-  position:absolute;left:50%;top:-11px;transform:translateX(-50%);
-  background:#fff;padding:0 9px;font-size:.72rem;color:var(--navy-soft);
-  letter-spacing:.06em;white-space:nowrap;
-}
-.leg .code{font-size:.78rem;color:var(--navy-soft);letter-spacing:.1em;}
-/* ---------- map ---------- */
-.mapwrap{margin:44px auto 0;max-width:660px;}
-.mapctl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:14px;}
-.seg{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden;}
-.seg button{
-  border:0;background:transparent;cursor:pointer;
-  font-family:var(--sans);font-weight:400;font-size:.76rem;letter-spacing:.1em;
-  color:var(--navy-soft);padding:6px 15px;line-height:1.6;
-}
-.seg button + button{border-left:1px solid var(--line);}
-.seg button:hover{color:var(--wisteria);}
-.seg button.on{background:var(--navy);color:#fff;}
-#map{
-  height:440px;border:1px solid var(--line);border-radius:3px;
-  background:var(--pearl);z-index:0;
-}
-.map-cap{
-  text-align:center;margin-top:14px;font-size:.8rem;
-  color:var(--navy-soft);letter-spacing:.08em;
-}
-.pin{
-  display:flex;align-items:center;justify-content:center;
-  width:26px;height:26px;border-radius:50%;background:#fff;
-  font-family:var(--serif);font-size:12px;font-weight:600;color:var(--navy);
-  box-shadow:0 1px 5px rgba(52,67,94,.3);
-}
-.leaflet-container{font-family:var(--sans);background:var(--pearl);}
-.leaflet-popup-content-wrapper{border-radius:3px;box-shadow:0 5px 20px rgba(52,67,94,.2);}
-.leaflet-popup-content{margin:14px 16px;min-width:170px;}
-.pop h5{margin:0;font-family:var(--serif);font-size:1rem;font-weight:600;color:var(--navy);}
-.pop .t{display:block;margin-top:3px;font-size:.72rem;letter-spacing:.1em;color:var(--wisteria);}
-.pop p{margin:7px 0 9px;font-size:.82rem;font-weight:300;color:var(--navy-soft);line-height:1.7;}
-.pop a{font-size:.77rem;color:var(--sea);text-decoration:none;border-bottom:1px solid var(--line);}
-.pop a:hover{color:var(--wisteria);}
-/* ---------- sections ---------- */
-section{padding:60px 0;}
-.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:34px;}
-.sec-head h2{font-size:1.42rem;letter-spacing:.06em;}
-.sec-head .rule{flex:1;height:1px;background:var(--line);}
-/* ---------- days ---------- */
-.day{
-  background:#fff;border:1px solid var(--line);border-radius:3px;
-  padding:30px 30px 26px;margin-bottom:20px;
-}
-.day.highlight{border-color:var(--sage);box-shadow:0 0 0 3px rgba(157,182,168,.2);}
-.day-top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px;}
-.day-num{
-  font-family:var(--serif);font-size:.82rem;letter-spacing:.2em;
-  color:#fff;background:var(--navy);padding:3px 11px;border-radius:2px;
-}
-.day.highlight .day-num{background:#6F8C7C;}
-.day-top h3{font-size:1.16rem;letter-spacing:.05em;}
-.day-date{font-size:.82rem;color:var(--navy-soft);letter-spacing:.08em;}
-.day-note{font-size:.86rem;color:var(--navy-soft);margin:0 0 22px;}
-.stop{display:flex;gap:18px;padding:15px 0;border-top:1px solid var(--line);}
-.stop:first-of-type{border-top:none;padding-top:4px;}
-.time{
-  flex:0 0 62px;font-size:.82rem;color:var(--wisteria);
-  letter-spacing:.06em;padding-top:3px;
-}
-.s-body{flex:1;min-width:0;}
-.stop h4{
-  margin:0 0 5px;font-family:var(--serif);font-weight:600;
-  font-size:1rem;letter-spacing:.03em;
-}
-.stop p{margin:0;font-size:.9rem;color:var(--navy-soft);}
-.tag{
-  display:inline-block;margin-left:9px;padding:2px 9px;border-radius:2px;
-  background:rgba(169,215,188,.35);color:#4A6B58;
-  font-size:.72rem;letter-spacing:.08em;vertical-align:middle;
-}
-.tag.cake{background:rgba(187,173,216,.4);color:#5A4E7C;}
-.bed{
-  margin-top:20px;padding-top:15px;border-top:1px dashed var(--line);
-  font-size:.84rem;color:var(--navy-soft);letter-spacing:.04em;
-}
-.bed span{color:var(--sea);}
-/* ---------- photos ---------- */
-.shot{margin:15px 0 2px;}
-.shot img{
-  width:100%;display:block;border-radius:2px;
-  aspect-ratio:3/2;object-fit:cover;
-  background:var(--pearl);filter:saturate(.94);
-}
-.shot figcaption{
-  margin-top:8px;font-size:.75rem;color:var(--navy-soft);letter-spacing:.08em;
-}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0 2px;}
-.duo img{
-  width:100%;display:block;border-radius:2px;
-  aspect-ratio:4/3;object-fit:cover;
-  background:var(--pearl);filter:saturate(.94);
-}
-.stop .duo-cap{margin:8px 0 2px;font-size:.75rem;color:var(--navy-soft);letter-spacing:.08em;}
-.thumb{
-  flex:0 0 100px;width:100px;height:100px;border-radius:2px;
-  object-fit:cover;background:var(--pearl);filter:saturate(.94);
-  align-self:flex-start;margin-top:3px;
-}
-/* ---------- ghibli panel ---------- */
-.ghibli-panel{
-  margin:15px 0 2px;padding:20px 22px;border-radius:2px;
-  border:1px solid var(--line);
-  background:linear-gradient(155deg,rgba(169,215,188,.3),rgba(187,173,216,.24));
-}
-.ghibli-panel ul{list-style:none;margin:0;padding:0;}
-.ghibli-panel li{
-  font-size:.88rem;color:var(--navy);padding:5px 0 5px 18px;position:relative;
-}
-.ghibli-panel li::before{
-  content:"";position:absolute;left:0;top:14px;
-  width:6px;height:6px;border-radius:50%;background:var(--wisteria);
-}
-.ghibli-panel .why{
-  margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);
-  font-size:.79rem;color:var(--navy-soft);
-}
-.stop h4 .kr{
-  margin-left:9px;font-family:var(--sans);font-weight:300;
-  font-size:.76rem;letter-spacing:.03em;color:var(--navy-soft);
-}
-/* ---------- eat note ---------- */
-.eat{
-  margin:11px 0 0;padding:11px 14px;border-radius:2px;
-  background:rgba(169,215,188,.18);border-left:2px solid var(--sage);
-}
-.stop .eat, .stop .eat p{font-size:.83rem;color:var(--navy-soft);line-height:1.75;margin:0;}
-.stop .eat b{color:var(--navy);font-weight:500;}
-.eat a{color:var(--sea);text-decoration:none;border-bottom:1px solid var(--line);}
-.eat a:hover{color:var(--wisteria);}
-/* ---------- info card ---------- */
-.card{
-  margin:15px 0 2px;padding:18px 20px;border-radius:2px;
-  border:1px solid var(--line);background:rgba(170,201,232,.13);
-}
-.card .row{display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:13px;}
-.card .row div{font-size:.86rem;color:var(--navy);font-weight:400;}
-.card .row b{
-  display:block;font-family:var(--sans);font-weight:500;
-  font-size:.68rem;letter-spacing:.16em;color:var(--wisteria);margin-bottom:1px;
-}
-.card ul{list-style:none;margin:0;padding:0;}
-.card li{font-size:.85rem;color:var(--navy-soft);padding:4px 0 4px 16px;position:relative;}
-.card li::before{
-  content:"";position:absolute;left:0;top:13px;
-  width:5px;height:5px;border-radius:50%;background:var(--sage);
-}
-.card .go{
-  display:inline-block;margin-top:13px;font-size:.78rem;
-  color:var(--sea);text-decoration:none;border-bottom:1px solid var(--line);
-}
-.card .go:hover{color:var(--wisteria);}
-/* ---------- side note ---------- */
-.cake-note{
-  background:rgba(187,173,216,.16);border-left:2px solid var(--lavender);
-  padding:18px 22px;margin-top:26px;font-size:.88rem;color:var(--navy-soft);
-}
-.cake-note b{
-  display:block;font-family:var(--serif);font-weight:600;
-  color:var(--navy);font-size:.98rem;margin-bottom:5px;
-}
-/* ---------- budget ---------- */
-table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);}
-th{
-  font-family:var(--sans);font-weight:500;font-size:.78rem;
-  letter-spacing:.14em;color:var(--navy-soft);
-  background:rgba(240,238,243,.7);
-}
-td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
-td small{display:block;font-size:.79rem;color:var(--navy-soft);line-height:1.6;}
-tr.total td{
-  font-weight:500;color:var(--navy);border-bottom:none;
-  background:rgba(187,173,216,.16);
-}
-.budget-note{
-  margin-top:16px;font-size:.85rem;color:var(--navy-soft);
-  padding-left:14px;border-left:2px solid var(--lavender);
-}
-/* ---------- checklist ---------- */
-.todo{list-style:none;padding:0;margin:0;}
-.todo li{
-  background:#fff;border:1px solid var(--line);border-radius:3px;
-  padding:17px 20px;margin-bottom:11px;font-size:.93rem;
-}
-.todo li > b{
-  display:block;font-family:var(--serif);font-weight:600;
-  font-size:.98rem;margin-bottom:4px;
-}
-.todo span b{font-weight:500;color:var(--navy);}
-.todo span a{color:var(--sea);text-decoration:none;border-bottom:1px solid var(--line);}
-.todo span a:hover{color:var(--wisteria);}
-.todo span{color:var(--navy-soft);font-size:.87rem;}
-/* ---------- todo tiers ---------- */
-.dday{margin:-22px 0 30px;font-size:.85rem;color:var(--navy-soft);letter-spacing:.06em;}
-.dday b{color:var(--wisteria);font-weight:500;}
-.tier{
-  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
-  margin:34px 0 13px;font-size:.84rem;color:var(--navy-soft);
-}
-.tier:first-of-type{margin-top:0;}
-.tier-tag{
-  font-family:var(--serif);font-weight:600;font-size:.76rem;letter-spacing:.16em;
-  color:#fff;background:var(--navy);padding:4px 13px;border-radius:2px;white-space:nowrap;
-}
-.tier.mid .tier-tag{background:var(--wisteria);}
-.tier.late .tier-tag{background:#6F8C7C;}
-/* ---------- notes ---------- */
-.notes{
-  background:rgba(170,201,232,.14);border-radius:3px;
-  padding:28px 30px;font-size:.9rem;color:var(--navy-soft);
-}
-.notes p{margin:0 0 13px;}
-.notes p:last-child{margin:0;}
-.notes b{color:var(--navy);font-weight:500;}
-/* ---------- credits ---------- */
-.credits{list-style:none;margin:0;padding:0;font-size:.82rem;color:var(--navy-soft);}
-.credits li{padding:7px 0;border-bottom:1px solid var(--line);}
-.credits li:last-child{border-bottom:none;}
-.credits b{font-weight:500;color:var(--navy);}
-.credits a{color:var(--sea);text-decoration:none;border-bottom:1px solid var(--line);}
-.credits a:hover{color:var(--wisteria);}
-footer{
-  padding:52px 0 70px;text-align:center;
-  font-size:.8rem;color:var(--navy-soft);letter-spacing:.1em;
-}
-footer .mark{color:var(--sage);font-size:1.1rem;letter-spacing:.3em;}
-@media (max-width:600px){
-  .hero{padding:60px 0 40px;}
-  .day{padding:24px 20px 20px;}
-  .stop{gap:12px;}
-  .time{flex:0 0 52px;font-size:.78rem;}
-  .stop{flex-wrap:wrap;}
-  .thumb{flex:0 0 100%;width:100%;height:130px;order:3;margin:12px 0 0;}
-  th,td{padding:11px 12px;}
-  .flights{padding:16px 18px;}
-  .leg{flex-wrap:wrap;gap:0 8px;align-items:baseline;font-size:.85rem;}
-  .leg .t{font-size:1.05rem;}
-  .leg .t:nth-child(1)::after{
-    content:"→";margin-left:8px;color:var(--navy-soft);
-    font-family:var(--sans);font-size:.82rem;font-weight:300;
-  }
-  .leg .code{margin-left:auto;}
-  .leg .arrow{
-    order:5;flex:0 0 100%;height:auto;background:none;margin-top:5px;
-  }
-  .leg .arrow span{
-    position:static;transform:none;background:none;padding:0;
-    display:block;text-align:center;white-space:normal;
-  }
-  #map{height:340px;}
-  .mapwrap{margin-top:34px;}
-  .seg button{padding:6px 12px;font-size:.72rem;}
-}
+:root{--navy:#34435E;--navy2:#5A6883;--sage:#9DB6A8;--sage-d:#5F7F6E;--mint:#A9D7BC;--mint-l:#E2F1E7;--mist:#AAC9E8;--mist-l:#E3EEF8;--sea:#6D93C8;
+--lav:#BBADD8;--wis:#8981C2;--pink:#F3C9D6;--rose:#E1A2BA;--pearl:#F0EEF3;--paper:#F8F7FA;--line:rgba(52,67,94,.14);
+--hand:"LXGW WenKai TC","Noto Serif TC",serif;--sans:"Noto Sans TC",system-ui,-apple-system,sans-serif;--tab:64px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--navy);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+padding-bottom:calc(var(--tab) + env(safe-area-inset-bottom) + 20px)}
+.wrap{max-width:540px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--hand);font-weight:700;margin:0;line-height:1.35}
+a{color:var(--sea)}b{font-weight:500;color:var(--navy)}
+/* hero */
+.hero{padding:26px 0 6px;text-align:center}
+.eyebrow{font-size:.72rem;letter-spacing:.3em;color:var(--sage-d)}
+.hero h1{font-size:2rem;letter-spacing:.06em;margin-top:6px}
+.hero h1 em{font-style:normal;color:var(--sage-d)}
+.hero .sub{margin:6px 0 0;font-size:.92rem;color:var(--navy2)}
+.chip{display:inline-block;margin-top:12px;padding:5px 16px;border-radius:999px;background:var(--mint-l);font-size:.84rem;color:var(--sage-d)}
+.chip b{color:var(--sage-d);font-weight:700}
+.sprig{display:block;margin:14px auto 0;width:120px;height:18px}
+/* panels */
+.panel{padding:18px 0 8px}
+.js .panel{display:none}.js .panel.on{display:block}
+.sec{margin:26px 0 12px;display:flex;align-items:center;gap:10px}
+.sec h2{font-size:1.2rem;letter-spacing:.06em}
+.sec::after{content:"";flex:1;border-top:2px dotted var(--sage);opacity:.6}
+.box{background:#fff;border-radius:18px;padding:16px;box-shadow:0 2px 10px rgba(52,67,94,.06);border:1px solid var(--line)}
+/* flights */
+.leg{display:flex;align-items:center;gap:10px;padding:8px 0}
+.leg+.leg{border-top:1px dashed var(--line)}
+.leg .t{font-family:var(--hand);font-size:1.35rem;font-weight:700;min-width:3.2em}
+.leg .t small{display:block;font-family:var(--sans);font-size:.68rem;font-weight:400;color:var(--navy2);letter-spacing:.08em}
+.leg .mid{flex:1;text-align:center;font-size:.74rem;color:var(--navy2);border-bottom:1.5px dotted var(--mist);padding-bottom:3px}
+.leg .t:last-child{text-align:right}
+/* map */
+.mapbox{padding:8px;overflow:hidden}
+.map{display:block;width:100%;height:auto;border-radius:12px}
+.map .sea{fill:var(--mist-l)}.map .land{fill:#EEF5EC}.map .shore{fill:none;stroke:var(--sage);stroke-width:2.2;stroke-linecap:round}
+.map .wave{fill:none;stroke:var(--mist);stroke-width:1.3;stroke-linecap:round}
+.map .tree path,.map .tree rect{fill:var(--mint)}.map .tree rect{fill:var(--sage)}
+.map .mt path{fill:#DCE9DF;stroke:var(--sage);stroke-width:1.2;stroke-linejoin:round}.map .mt text{font-family:var(--hand);font-size:9px;fill:var(--sage-d)}
+.map .seatxt{font-family:var(--hand);font-size:9px;fill:var(--sea);opacity:.7}
+.pin circle{stroke:#fff;stroke-width:2}.pin .pn{font-size:9.5px;font-weight:700;text-anchor:middle;fill:var(--navy);font-family:var(--sans)}
+.pin .pl{font-family:var(--hand);font-size:11.5px;font-weight:700;fill:var(--navy);paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.pin .ps{font-size:8px;fill:var(--navy2);font-family:var(--sans);paint-order:stroke;stroke:#fff;stroke-width:2.5px}
+.pin.d0 circle{fill:#fff;stroke:var(--navy);stroke-width:1.6}.pin.d1 circle{fill:var(--mist)}.pin.d2 circle{fill:var(--pink)}.pin.d3 circle{fill:var(--mint)}
+.legend{display:flex;justify-content:center;gap:14px;margin:10px 0 4px;font-size:.78rem;color:var(--navy2)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+/* day summary cards */
+.days{display:grid;gap:10px}
+.dcard{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:#fff}
+.dcard .badge{flex:0 0 54px;height:54px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--hand);font-weight:700;line-height:1.15}
+.dcard .badge small{font-family:var(--sans);font-size:.62rem;font-weight:400;letter-spacing:.1em}
+.dcard h3{font-size:1.05rem}.dcard p{margin:2px 0 0;font-size:.84rem;color:var(--navy2);line-height:1.55}
+.dcard::after{content:"›";font-size:1.5rem;color:var(--sage);margin-left:auto}
+.b1{background:var(--mist-l)}.b2{background:#FBE9EF}.b3{background:var(--mint-l)}
+/* day head */
+.dhead{border-radius:20px;padding:18px 18px 16px;margin-bottom:6px}
+.dhead .k{font-size:.74rem;letter-spacing:.22em;color:var(--navy2)}
+.dhead h2{font-size:1.5rem;margin-top:2px}
+.dhead p{margin:6px 0 0;font-size:.92rem;color:var(--navy2);line-height:1.65}
+.dhead .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dhead .meta span{background:rgba(255,255,255,.75);border-radius:999px;padding:3px 12px;font-size:.78rem}
+/* timeline */
+.tl{list-style:none;margin:14px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:25px;top:14px;bottom:20px;border-left:2px dotted var(--sage);opacity:.7}
+.stop{position:relative;padding:0 0 14px 62px}
+.st-time{position:absolute;left:0;top:10px;width:52px;text-align:center;font-family:var(--hand);font-weight:700;font-size:.98rem;background:var(--paper);padding:3px 0;border-radius:10px;color:var(--navy)}
+.st-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 15px 13px;box-shadow:0 2px 8px rgba(52,67,94,.05)}
+.st-card h3{font-size:1.12rem;letter-spacing:.02em}
+.kr{margin:1px 0 0;font-size:.76rem;color:var(--navy2);letter-spacing:.02em}
+.desc{margin:7px 0 0;font-size:.93rem;color:#48566F;line-height:1.75}
+.tag{display:inline-block;margin-left:8px;padding:1px 10px;border-radius:999px;background:var(--mist-l);color:#3F5F8C;font-family:var(--sans);font-size:.7rem;font-weight:500;letter-spacing:.04em;vertical-align:3px;white-space:nowrap}
+.tag.mint{background:var(--mint-l);color:var(--sage-d)}.tag.pink{background:#FBE1E9;color:#A2516E}.tag.soft{background:var(--pearl);color:var(--navy2)}
+.ph{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-top:11px;background:var(--pearl)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:11px 0 0}
+.facts div{background:var(--paper);border-radius:10px;padding:6px 10px}
+.facts dt{font-size:.66rem;letter-spacing:.1em;color:var(--sage-d)}
+.facts dd{margin:0;font-size:.88rem;font-weight:500}
+details{margin-top:10px;border-top:1px dashed var(--line);padding-top:6px}
+summary{cursor:pointer;font-size:.84rem;color:var(--sage-d);padding:6px 0;list-style:none;min-height:36px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";margin-right:6px;font-weight:700}details[open] summary::before{content:"－"}
+details p{margin:2px 0 6px;font-size:.9rem;color:#48566F}
+details ul{margin:0;padding:0 0 2px 1.15em;font-size:.88rem;color:#48566F}details li{margin:3px 0;line-height:1.65}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;padding:0 14px;border-radius:12px;border:1.5px solid var(--sage);color:var(--sage-d);background:#fff;text-decoration:none;font-size:.86rem;font-weight:500;white-space:nowrap}
+.btn.nav{background:var(--sage-d);border-color:var(--sage-d);color:#fff}
+.btn:active{transform:scale(.97)}
+.stop.now .st-time{background:var(--navy);color:#fff}
+.stop.now .st-card{border-color:var(--sage-d);box-shadow:0 0 0 3px rgba(157,182,168,.35)}
+.stop.now .st-card::before{content:"現在";float:right;font-size:.68rem;background:var(--navy);color:#fff;border-radius:999px;padding:1px 9px;margin-left:8px}
+.stop.past{opacity:.55}
+.bed{margin:4px 0 0 62px;padding:10px 14px;border-radius:14px;background:var(--mist-l);font-size:.86rem;color:var(--navy2)}
+.note{border-radius:18px;padding:14px 16px;font-size:.92rem;color:#48566F;margin-top:12px}
+.note b.h{display:block;font-family:var(--hand);font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:3px}
+.note.pink{background:#FBE9EF}.note.blue{background:var(--mist-l)}.note.mint{background:var(--mint-l)}
+.daynav{display:flex;gap:10px;margin:8px 0 0}.daynav a{flex:1}
+/* budget */
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td{padding:10px 2px;border-bottom:1px dashed var(--line);vertical-align:top}
+td small{display:block;font-size:.76rem;color:var(--navy2);line-height:1.55}
+td.num{text-align:right;white-space:nowrap;font-weight:500;font-variant-numeric:tabular-nums;padding-left:10px}
+tr.total td{border-bottom:none;font-family:var(--hand);font-weight:700;font-size:1.1rem;padding-top:12px}
+.fine{font-size:.82rem;color:var(--navy2);margin:10px 2px 0;line-height:1.7}
+/* checklist */
+.tier{margin:22px 2px 8px;font-size:.82rem;color:var(--navy2)}
+.tier b{font-family:var(--hand);font-size:.95rem;background:var(--navy);color:#fff;font-weight:700;border-radius:999px;padding:2px 13px;margin-right:8px}
+.tier.t2 b{background:var(--wis)}.tier.t3 b{background:var(--sage-d)}
+.todo{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.todo li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:4px 14px 12px}
+.todo label{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer;font-family:var(--hand);font-weight:700;font-size:1.06rem}
+.todo input{appearance:none;-webkit-appearance:none;flex:0 0 26px;height:26px;border-radius:9px;border:2px solid var(--sage);background:#fff;margin:0;position:relative}
+.todo input:checked{background:var(--sage-d);border-color:var(--sage-d)}
+.todo input:checked::after{content:"";position:absolute;left:8px;top:3px;width:6px;height:12px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.todo li.done{background:var(--mint-l)}.todo li.done label{color:var(--sage-d);text-decoration:line-through;text-decoration-thickness:1.5px}
+.todo .d{font-size:.88rem;color:#48566F;line-height:1.72}.todo li.done .d{display:none}
+.prog{height:8px;border-radius:99px;background:var(--pearl);overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;background:var(--sage);border-radius:99px;width:0;transition:width .3s}
+.notes p{margin:0 0 12px;font-size:.92rem;color:#48566F}.notes p:last-child{margin:0}
+.credits{list-style:none;margin:0;padding:0;font-size:.78rem;color:var(--navy2)}.credits li{padding:4px 0}
+footer{text-align:center;font-size:.76rem;color:var(--navy2);letter-spacing:.1em;padding:26px 0 8px}
+/* tab bar */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs div{max-width:540px;margin:0 auto;display:flex;height:var(--tab)}
+.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:var(--navy2);font-size:.68rem;letter-spacing:.06em;gap:1px}
+.tabs a strong{font-family:var(--hand);font-size:1.08rem;font-weight:700;line-height:1.2;padding:2px 12px;border-radius:999px}
+.tabs a.on{color:var(--navy)}.tabs a.on strong{background:var(--mint);}
+.tabs a[data-go=d2].on strong{background:var(--pink)}.tabs a[data-go=d1].on strong{background:var(--mist)}
+@media(min-width:700px){.hero h1{font-size:2.4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.prog i{transition:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="hero">
-  <div class="eyebrow">Jeju &middot; Studio Ghibli</div>
-  <h1>濟州島<em>吉卜力</em>三日</h1>
-  <p class="sub">2027.01.16（六）– 01.18（一）　東部集中．兩人同行</p>
-  <div class="status">3 天 2 夜｜機票・住宿・門票<b>待訂</b></div>
-  <div class="flights">
-    <div class="leg">
-      <div class="t">02:45</div>
-      <div class="arrow"><span>真航空・直飛 2 小時 20 分</span></div>
-      <div class="t">06:05</div>
-      <div class="code">TPE → CJU</div>
-    </div>
-    <div class="leg">
-      <div class="t">22:15</div>
-      <div class="arrow"><span>真航空・直飛 2 小時 30 分</span></div>
-      <div class="t">23:45</div>
-      <div class="code">CJU → TPE</div>
-    </div>
+
+<section class="panel on" id="home">
+  <header class="hero">
+    <div class="eyebrow">JEJU ・ 2027</div>
+    <h1>濟州<em>吉卜力</em>三日</h1>
+    <p class="sub">1/16（六）– 1/18（一）・兩人自駕</p>
+    <div class="chip" id="ddaychip">距離出發 <b id="dday">—</b></div>
+    <svg class="sprig" viewBox="0 0 120 18" aria-hidden="true"><path d="M8 9h104" stroke="#9DB6A8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 6"/><g fill="#A9D7BC"><ellipse cx="46" cy="6" rx="6" ry="3" transform="rotate(-25 46 6)"/><ellipse cx="74" cy="6" rx="6" ry="3" transform="rotate(25 74 6)"/><ellipse cx="52" cy="13" rx="5" ry="2.6" transform="rotate(20 52 13)"/><ellipse cx="68" cy="13" rx="5" ry="2.6" transform="rotate(-20 68 13)"/></g><circle cx="60" cy="9" r="3.4" fill="#F3C9D6"/></svg>
+  </header>
+
+  <div class="box">
+    <div class="leg"><div class="t">02:45<small>桃園 TPE</small></div><div class="mid">1/16（六）・真航空 2h20</div><div class="t">06:05<small>濟州 CJU</small></div></div>
+    <div class="leg"><div class="t">22:15<small>濟州 CJU</small></div><div class="mid">1/18（一）・真航空 2h30</div><div class="t">23:45<small>桃園 TPE</small></div></div>
   </div>
-  <div class="mapwrap">
-    <div class="mapctl">
-      <div class="seg" id="dayFilter">
-        <button type="button" class="on" data-day="all">全部</button>
-        <button type="button" data-day="1">DAY 1</button>
-        <button type="button" data-day="2">DAY 2</button>
-        <button type="button" data-day="3">DAY 3</button>
-      </div>
-      <div class="seg" id="layerToggle">
-        <button type="button" class="on" data-layer="map">地圖</button>
-        <button type="button" data-layer="sat">衛星</button>
-      </div>
-    </div>
-    <div id="map"></div>
-    <p class="map-cap">點標記看說明，每個點都能直接開 Google 地圖導航</p>
+
+  <div class="sec"><h2>行程地圖</h2></div>
+  <div class="box mapbox"><svg class="map" viewBox="0 0 360 250" role="img" aria-label="濟州東北部的手繪行程地圖，標出三天會去的地方">
+<rect width="360" height="250" class="sea"/><path class="wave" d="M30,40 q4,-4 8,0 t8,0 t8,0"/><path class="wave" d="M120,22 q4,-4 8,0 t8,0 t8,0"/><path class="wave" d="M210,20 q4,-4 8,0 t8,0 t8,0"/><path class="wave" d="M300,42 q4,-4 8,0 t8,0 t8,0"/><path class="wave" d="M318,150 q4,-4 8,0 t8,0 t8,0"/><path class="wave" d="M20,95 q4,-4 8,0 t8,0 t8,0"/>
+<path d="M-16.7,148.7 Q30.0,115.8 40.0,109.8 Q50.0,103.9 58.4,102.6 Q66.7,101.3 85.0,96.0 Q103.3,90.8 120.0,81.6 Q136.7,72.4 150.0,70.4 Q163.3,68.4 180.0,60.5 Q196.7,52.6 206.7,50.7 Q216.7,48.7 232.3,51.3 Q248.0,53.9 259.0,62.5 Q270.0,71.1 282.0,82.9 Q294.0,94.7 307.0,113.2 Q320.0,131.6 328.4,150.0 Q336.7,168.4 341.7,181.6 Q346.7,194.7 341.7,215.8 Q336.7,236.8 328.4,263.1 L320.0,289.5 L320.0,260 L-10,260 L-10,148.7 Z" class="land"/><path d="M-16.7,148.7 Q30.0,115.8 40.0,109.8 Q50.0,103.9 58.4,102.6 Q66.7,101.3 85.0,96.0 Q103.3,90.8 120.0,81.6 Q136.7,72.4 150.0,70.4 Q163.3,68.4 180.0,60.5 Q196.7,52.6 206.7,50.7 Q216.7,48.7 232.3,51.3 Q248.0,53.9 259.0,62.5 Q270.0,71.1 282.0,82.9 Q294.0,94.7 307.0,113.2 Q320.0,131.6 328.4,150.0 Q336.7,168.4 341.7,181.6 Q346.7,194.7 341.7,215.8 Q336.7,236.8 328.4,263.1 L320.0,289.5" class="shore"/>
+<g transform="translate(214,205) scale(1)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(228,212) scale(0.8)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(262,196) scale(0.9)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(200,190) scale(0.7)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(150,200) scale(1)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(120,215) scale(0.8)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(60,210) scale(0.9)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(90,190) scale(0.7)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(300,205) scale(0.8)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g><g transform="translate(176,225) scale(0.9)" class="tree"><path d="M0,-9 L5,0 L-5,0 Z"/><path d="M0,-4 L6,5 L-6,5 Z"/><rect x="-1" y="5" width="2" height="3"/></g>
+<g class="mt" transform="translate(40,232)"><path d="M-26,10 L-6,-16 L2,-8 L10,-18 L30,10 Z"/><text x="2" y="-22" text-anchor="middle">漢拏山 ↙</text></g>
+<text class="seatxt" x="180.0" y="14" text-anchor="middle">濟 州 海 峽</text>
+<a href="#d1" data-go="d1" class="pin d1"><circle cx="28.7" cy="120.4" r="9.5"/><text class="pn" x="28.7" y="124.0">泡</text><text class="pl" x="18.7" y="143.4" text-anchor="start">道頭海水公園</text><text class="ps" x="18.7" y="153.4" text-anchor="start">D1 補眠・D3</text></a><a href="#home" data-go="home" class="pin d0"><circle cx="48.0" cy="119.7" r="9.5"/><text class="pn" x="48.0" y="123.3">✈</text><text class="pl" x="42.0" y="105.7" text-anchor="middle">機場</text></a><a href="#d1" data-go="d1" class="pin d0"><circle cx="71.3" cy="110.5" r="9.5"/><text class="pn" x="71.3" y="114.1">宿</text><text class="pl" x="85.3" y="111.5" text-anchor="start">塔洞・飯店</text><text class="ps" x="85.3" y="121.5" text-anchor="start">市場・晚餐</text></a><a href="#d1" data-go="d1" class="pin d1"><circle cx="163.3" cy="75.0" r="9.5"/><text class="pn" x="163.3" y="78.6">1</text><text class="pl" x="163.3" y="97.0" text-anchor="middle">咸德海邊</text><text class="ps" x="163.3" y="107.0" text-anchor="middle">D1 午餐</text></a><a href="#d2" data-go="d2" class="pin d2"><circle cx="231.3" cy="93.4" r="9.5"/><text class="pn" x="231.3" y="97.0">1</text><text class="pl" x="231.3" y="115.4" text-anchor="middle">萬丈窟</text><text class="ps" x="231.3" y="125.4" text-anchor="middle">D2 09:30</text></a><a href="#d2" data-go="d2" class="pin d2"><circle cx="250.0" cy="57.2" r="9.5"/><text class="pn" x="250.0" y="60.800000000000004">4</text><text class="pl" x="262.0" y="49.2" text-anchor="start">月汀里</text></a><a href="#d2" data-go="d2" class="pin d2"><circle cx="292.0" cy="100.0" r="9.5"/><text class="pn" x="292.0" y="103.6">2</text><text class="pl" x="282.0" y="122.0" text-anchor="middle">海女博物館</text><text class="ps" x="282.0" y="132.0" text-anchor="middle">D2 11:15</text></a><a href="#d2" data-go="d2" class="pin d2"><circle cx="326.7" cy="173.7" r="9.5"/><text class="pn" x="326.7" y="177.29999999999998">3</text><text class="pl" x="336.7" y="195.7" text-anchor="end">吾照海女之家</text><text class="ps" x="336.7" y="205.7" text-anchor="end">D2 午餐</text></a><a href="#d3" data-go="d3" class="pin d3"><circle cx="234.7" cy="165.8" r="9.5"/><text class="pn" x="234.7" y="169.4">★</text><text class="pl" x="221.7" y="166.8" text-anchor="end">松堂・吉卜力展</text><text class="ps" x="221.7" y="176.8" text-anchor="end">D3 主場</text></a>
+</svg>
+    <div class="legend"><span><i style="background:var(--mist)"></i>Day 1</span><span><i style="background:var(--pink)"></i>Day 2</span><span><i style="background:var(--mint)"></i>Day 3</span></div>
   </div>
-</header>
-<section>
-  <div class="sec-head"><h2>三天行程</h2><div class="rule"></div></div>
-  <article class="day">
-    <div class="day-top">
-      <span class="day-num">DAY 1</span><h3>落地・泡湯補眠・濟州市</h3>
-      <span class="day-date">1/16（六）</span>
-    </div>
-    <p class="day-note">凌晨班機、清晨落地。這天不排遠路：吃熱湯、泡湯補眠，下午去最近的海邊走走，傍晚回市區。</p>
-    <div class="stop">
-      <div class="time">06:05</div>
-      <div class="s-body"><h4>濟州國際機場</h4><p>入境、領行李、取車。國際駕照與台灣駕照正本要一起帶。清晨入境人少，抓 07:00 前後開上路。出航廈搭樂天租車的免費接駁車，5–10 分鐘到 Auto House。<a href="https://www.lotterentacar.net/hp/eng/carLife/jejuAuto.do" target="_blank" rel="noopener">樂天租車・濟州 Auto House →</a></p></div>
-    </div>
-    <div class="stop">
-      <div class="time">07:20</div>
-      <div class="s-body">
-        <h4>宇進解酒湯<span class="kr">우진해장국</span><span class="tag">早餐</span></h4>
-        <p>取車後開進市區約 10 分鐘。六點就開，紅眼班機落地後的第一碗熱湯。</p>
-        <div class="eat"><b>06:00–22:00・全年無休</b>｜4.1 分（9,473 則）｜每人 10,000–20,000 韓元<br>
-        濟州最有名的解酒湯店，招牌是蕨菜解酒湯，濃稠帶點藥膳感。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">看照片・地圖 →</a></div>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">08:30</div>
-      <div class="s-body">
-        <h4>道頭海水公園<span class="kr">도두해수파크</span><span class="tag">泡湯補眠</span></h4>
-        <p>早餐後開車約 15 分鐘，在機場旁的道頭洞。飯店下午才能入住，這裡正好接住中間的空檔：先泡海水湯把機上的僵硬泡開，再到 3 樓汗蒸幕區的<b>氧氣睡眠艙</b>補眠——一人一間、可以上鎖，比大通鋪的休息區安靜。睡飽再開車，待到 11 點左右。</p>
-        <div class="card">
-          <div class="row">
-            <div><b>桑拿</b>10,000 韓元</div>
-            <div><b>汗蒸幕</b>14,000 韓元</div>
-            <div><b>氧氣睡眠艙</b>租用 10,000 韓元</div>
-            <div><b>營業</b>24 小時</div>
-            <div><b>離機場</b>車程約 5 分鐘</div>
-          </div>
-          <ul>
-            <li>睡眠艙在 3 樓汗蒸幕區，所以買含汗蒸幕的票；鑰匙在 1 樓櫃台領，另押保證金 10,000 韓元，還鑰匙時退</li>
-            <li>男女分房、一人一間，兩個人各租一間；進出都要帶鑰匙，門鎖上要另外付費</li>
-            <li>喝過酒不能用；心臟病、高血壓、糖尿病、孕婦也不開放</li>
-            <li>限汗蒸幕（或炭窯）票的客人使用，入室起最長 20 小時，補眠兩三個小時綽綽有餘</li>
-            <li>官網沒寫要不要預約、有幾間——到櫃台先問，滿了就改躺休息區</li>
-            <li><a class="go" style="margin-top:0" href="https://seawaterpark.com/caqsule" target="_blank" rel="noopener">氧氣睡眠艙說明 →</a></li>
-            <li>用的是海水，誰都能進、不用預約</li>
-            <li>裸湯、男女分開——這是韓國大眾湯的常態，不用帶泳衣</li>
-          </ul>
-          <a class="go" href="https://seawaterpark.com/charge" target="_blank" rel="noopener">官網價目表 →</a>
-        </div>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">11:50</div>
-      <div class="s-body"><h4>咸德海邊<span class="kr">함덕해수욕장</span><span class="tag">午餐・散步</span></h4><p>道頭往東約 35 分鐘，是這天唯一的一段路。青綠色的淺灣配白沙，海邊一排餐廳與咖啡店，現場挑一家吃午餐、坐著看海。一月風大就待在室內看，不用勉強下去。精神還好的話，14:00 前後回市區。<a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener">看照片・地圖 →</a></p></div>
-      <img class="thumb" src="assets/hamdeok.jpg" alt="咸德海邊的青綠色淺灣與白色沙灘" loading="lazy" decoding="async">
-    </div>
-    <div class="stop">
-      <div class="time">14:30</div>
-      <div class="s-body"><h4>飯店入住・休息</h4><p>咸德回塔洞約 25 分鐘。入住後睡個午覺，把紅眼班機欠的補回來，傍晚再出門。</p></div>
-    </div>
-    <div class="stop">
-      <div class="time">17:30</div>
-      <div class="s-body"><h4>東門傳統市場</h4><p>飯店走路約 12 分鐘。橘子、乾貨、伴手禮先逛一輪，到的時間剛好接上夜市開張。</p>
-        <div class="card">
-      <div class="row">
-        <div><b>日市</b>08:00–21:00</div>
-        <div><b>夜市</b>18:00 起</div>
-        <div><b>入場</b>免費</div>
-      </div>
-      <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%99%EB%AC%B8%EC%9E%AC%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">看照片・地圖 →</a>
-    </div></div>
-      <img class="thumb" src="assets/dongmun.jpg" alt="東門市場攤位上堆滿的濟州橘子與水果" loading="lazy" decoding="async">
-    </div>
-    <div class="stop">
-      <div class="time">19:00</div>
-      <div class="s-body">
-        <h4>濟州宮書體<span class="kr">제주 궁서체</span><span class="tag">晚餐</span></h4>
-        <p>飯店走路 8 分鐘。白帶魚是濟州的招牌，跟隔天慶生的黑豬肉不重複。吃完早點回去睡。</p>
-        <div class="eat"><b>10:00–22:00・全年無休</b>｜4.6 分（334 則）——這趟找到評分最高的一家<br>
-        招牌是烤白帶魚與白帶魚釜飯，上的是韓式一桌菜，十幾樣小菜配石鍋一起端上來，靠窗位子看得到海。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EC%A3%BC%20%EA%B6%81%EC%84%9C%EC%B2%B4%20%ED%83%91%EB%8F%99%EB%A1%9C11%EA%B8%B8" target="_blank" rel="noopener">看照片・地圖 →</a></div>
-      </div>
-    </div>
-    <div class="bed">住宿 <span>濟州島海洋套房酒店</span>・塔洞海邊・第 1 晚</div>
-    <div class="card">
-      <div class="row">
-        <div><b>評分</b>8.4／10（1,503 則）</div>
-        <div><b>兩晚</b>NT$5,278（原日期報價）</div>
-        <div><b>停車</b>免費室內停車場</div>
-        <div><b>走到黑豬肉街</b>約 7 分鐘</div>
-        <div><b>走到東門市場</b>約 12 分鐘</div>
-      </div>
-      <ul>
-        <li>四星，房型為海景或市景雙人房，塔洞海邊那側看得到海</li>
-        <li>訂房時問能不能提早入住或先寄放行李——Day 1 清晨就落地</li>
-        <li>市區停車位緊，室內停車場是選這間最實際的理由</li>
-      </ul>
-      <a class="go" href="https://www.booking.com/hotel/kr/ocean-suites-jeju-jeju.html" target="_blank" rel="noopener">在 Booking 看房間照片與訂房 →</a>
-    </div>
-  </article>
-  <article class="day">
-    <div class="day-top">
-      <span class="day-num">DAY 2</span><h3>萬丈窟・海女<span class="tag cake">慶生</span></h3>
-      <span class="day-date">1/17（日）</span>
-    </div>
-    <p class="day-note">睡飽的第二天往東走一圈：熔岩洞、海女博物館、海女現撈的午餐，傍晚回市區慶生。</p>
-    <div class="stop">
-      <div class="time">08:00</div>
-      <div class="s-body">
-        <h4>恩熙家解酒湯・本店<span class="kr">은희네해장국 본점</span><span class="tag">早餐</span></h4>
-        <p>飯店開車 5 分鐘，方向往東，吃完直接上路，不用回頭。</p>
-        <div class="eat"><b>06:00–15:00・週四公休</b>（1/17 週日有開）｜4.3 分（2,364 則）｜每人 10,000–20,000 韓元<br>
-        牛肉湯頭濃，跟前一天的蕨菜解酒湯完全不同味道。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9D%80%ED%9D%AC%EB%84%A4%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EB%B3%B8%EC%A0%90%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">看照片・地圖 →</a></div>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">09:30</div>
-      <div class="s-body">
-        <h4>萬丈窟<span class="kr">만장굴</span><span class="tag">世界自然遺產</span></h4>
-        <p>早餐後往東約 40 分鐘，趕在週日人潮之前進洞。開放的是第二入口往上游約 1 公里，來回一小時，尾端就是全世界最大的熔岩石柱，7.6 公尺高。洞內全年恆溫，一月進去比外面暖。</p>
-        <div class="card">
-      <div class="row">
-        <div><b>營業</b>09:00–18:00</div>
-        <div><b>入場截止</b>17:00</div>
-        <div><b>公休</b>每月第一個週三</div>
-        <div><b>門票</b>4,000 韓元</div>
-      </div>
-      <ul>
-        <li>1 月的第一個週三是 1/6，不影響 1/17</li>
-        <li>地面濕滑不平，好走的鞋比什麼都重要</li>
-      </ul>
-      <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A7%8C%EC%9E%A5%EA%B5%B4" target="_blank" rel="noopener">看照片・地圖 →</a>
-    </div>
-        <figure class="shot">
-          <img src="assets/manjanggul.jpg" alt="萬丈窟熔岩洞內部，一排照明燈沿著寬闊的熔岩通道往深處延伸" loading="lazy" decoding="async">
-          <figcaption>燈光沿著熔岩通道往深處延伸，通道比想像中寬得多</figcaption>
-        </figure>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">11:15</div>
-      <div class="s-body">
-        <h4>濟州海女博物館<span class="tag">海女文化</span></h4>
-        <p>萬丈窟往東約 25 分鐘，順路不繞。常設展在一二樓，三樓有特展，紀錄片有中英韓三語，另有實物大的房舍與海女火塘復原（下海前後升火取暖、換衣服的石砌圍牆）、潛水工具與影像資料。慢慢逛約 1–2 小時，停車位充足。海女文化 2016 年列入 UNESCO 非物質文化遺產。</p>
-        <div class="card">
-      <div class="row">
-        <div><b>營業</b>09:00–18:00</div>
-        <div><b>售票截止</b>17:00</div>
-        <div><b>公休</b>每週一</div>
-        <div><b>門票</b>1,100 韓元</div>
-      </div>
-      <ul>
-        <li>13–24 歲 500 韓元，12 歲以下與 65 歲以上免費</li>
-        <li>週一休館，所以排在週日的 Day 2，不能挪到 Day 3</li>
-      </ul>
-      <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EB%85%80%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">看照片・地圖 →</a>
-    </div>
-        <div class="duo">
-          <img src="assets/haenyeo.jpg" alt="海女穿著潛水衣，抱著網袋與橘色浮球從海邊上岸" loading="lazy" decoding="async">
-          <img src="assets/haenyeo-museum.jpg" alt="濟州海女博物館的圓形建築外觀與前庭草地" loading="lazy" decoding="async">
-        </div>
-        <p class="duo-cap">左：城山一帶真正上岸的海女／右：博物館建築本身</p>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">13:00</div>
-      <div class="s-body">
-        <h4>吾照海女之家<span class="kr">오조해녀의집</span><span class="tag">午餐</span></h4>
-        <p>博物館往南 14 分鐘，在城山北邊的吾照里。剛看完海女的故事，接著吃她們撈上來的東西。</p>
-        <div class="eat"><b>07:00–18:00・全年無休</b>｜3.9 分（1,056 則）｜每人 10,000–20,000 韓元<br>
-        吾照里漁民組合直營，1986 年開到現在，白色燈塔造型的建築。招牌是鮑魚粥 12,000 韓元，另有海螺、海參、章魚。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%A4%EC%A1%B0%ED%95%B4%EB%85%80%EC%9D%98%EC%A7%91" target="_blank" rel="noopener">看照片・地圖 →</a></div>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">14:45</div>
-      <div class="s-body"><h4>月汀里海邊<span class="kr">월정리해변</span><span class="tag">想停再停</span></h4><p>回程沿北海岸往西約 35 分鐘。整排面海的咖啡店，挑一家坐一小時。累了就跳過直接回飯店，這站沒有非去不可。月汀里回塔洞約 50 分鐘，16:45 前後到飯店休息。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9B%94%EC%A0%95%EB%A6%AC%ED%95%B4%EB%B3%80" target="_blank" rel="noopener">看照片・地圖 →</a></p></div>
-    </div>
-    <div class="stop">
-      <div class="time">19:00</div>
-      <div class="s-body">
-        <h4>豚香氣<span class="kr">돈향기</span><span class="tag cake">慶生晚餐</span></h4>
-        <p>飯店走路 7 分鐘就到，整條街上評價最好的一家。車停飯店不用再開，可以配濟州橘子燒酒或橘子馬格利。週日晚上先訂位比較穩。</p>
-        <div class="eat"><b>11:00–22:40・全年無休</b>｜4.4 分（614 則）｜每人 20,000–30,000 韓元｜+82 64-724-0228<br>
-        <b>店員桌邊代烤</b>，客人只要吃；有中文服務。附韓式蒸蛋、泡菜湯、蕎麥冷麵，烤鮑魚評價也好。同一條街備選：Top Bupyeong 4.4 分、大豚 4.0 分。<a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%88%ED%96%A5%EA%B8%B0%20%EC%A0%9C%EC%A3%BC%20%EA%B4%80%EB%8D%95%EB%A1%9C15%EA%B8%B8" target="_blank" rel="noopener">看照片・地圖 →</a></div>
-      </div>
-      <img class="thumb" src="assets/blackpork.jpg" alt="炭火烤網上的厚切五花與梅花豬肉" loading="lazy" decoding="async">
-    </div>
-    <div class="bed">住宿 <span>濟州島海洋套房酒店</span>・第 2 晚（不換飯店）</div>
-  </article>
-  <article class="day highlight">
-    <div class="day-top">
-      <span class="day-num">DAY 3</span><h3>吉卜力一日・夜班機返台</h3>
-      <span class="day-date">1/18（一）</span>
-    </div>
-    <p class="day-note">整趟的主場，排在週一，是三天裡人最少的一天。22:15 的飛機，整個白天只放這一站，慢慢逛。</p>
-    <div class="stop">
-      <div class="time">09:30</div>
-      <div class="s-body"><h4>早餐・退房</h4><p>今天早上不用趕，睡飽再出門，10:00 前後退房。前兩天喜歡哪家解酒湯就再吃一次，或在飯店吃（一人 24,000 韓元）。行李全部上車，<b>放後車廂、不要留在座位上</b>，今天一路帶著走到機場。</p></div>
-    </div>
-    <div class="stop">
-      <div class="time">11:00</div>
-      <div class="s-body">
-        <h4>松堂童話村＋官方吉卜力展<span class="tag">主場 5 小時</span></h4>
-        <p>飯店往東開約 50 分鐘，這天只有這一站。官方「吉卜力工作室展 in Jeju」在園區內的童話藝術中心。<b>冬季（11–4 月）展場 9:00–18:00、17:00 停止入場</b>，比夏天早一小時。園區三萬坪免費入場、免費停車，走不動可搭觀光小火車（成人 6,000 韓元）。龍貓專賣店、魔女宅急便 Corico 咖啡、全韓最大 Starbucks Reserve 都在這裡，午餐咖啡一起解決。週一人少，可以慢慢逛、慢慢挑周邊。展覽本身官方建議 90 分鐘，其餘時間都是園區。</p>
-                <div class="card">
-      <div class="row">
-        <div><b>展場（冬季）</b>09:00–18:00</div>
-        <div><b>入場截止</b>17:00</div>
-        <div><b>展場門票</b>22,000 韓元</div>
-        <div><b>園區</b>免費入場・免費停車</div>
-      </div>
-      <ul>
-        <li>11:00 先進展場（官方建議 90 分鐘，上午人最少）→ 12:30 園區午餐 → 下午逛園區、挑周邊</li>
-        <li>16:30 前後離開，往機場方向走</li>
-      </ul>
-      <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%99%ED%99%94%EB%A7%88%EC%9D%84%20%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">看照片・地圖 →</a>
-    </div>
-        <div class="ghibli-panel">
-          <ul>
-            <li>童話藝術中心的官方展場——場景重現與原畫，是整趟的主要目的</li>
-            <li>龍貓專賣店：韓國少數的官方店，定價接近東京，預算容易破表</li>
-            <li>魔女宅急便 Corico 咖啡：外帶一杯，園區裡邊走邊喝</li>
-            <li>全韓最大的 Starbucks Reserve：冷到受不了時的室內避難所</li>
-          </ul>
-          <p class="why">這一站沒有放照片——展覽與吉卜力的官方影像都受版權保護，不能自由使用。出發前到售票平台看官方宣傳圖最準。</p>
-        </div>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">17:15</div>
-      <div class="s-body">
-        <h4>道頭海水公園<span class="kr">도두해수파크</span><span class="tag">想泡再泡</span></h4>
-        <p>從松堂往西約 45 分鐘，就在機場旁邊。走了一整天，上夜班機前泡一下、換套乾淨衣服，回程會舒服很多。只泡湯買桑拿票就好，抓一小時。不想泡就把這段時間留給晚餐。</p>
-      </div>
-    </div>
-    <div class="stop">
-      <div class="time">18:40</div>
-      <div class="s-body"><h4>晚餐</h4><p>道頭洞一帶或機場周邊簡單吃。要開車去還車，這餐不喝酒。</p></div>
-    </div>
-    <div class="stop">
-      <div class="time">19:30</div>
-      <div class="s-body"><h4>還車・前往機場</h4><p>道頭到租車營業所約 5–10 分鐘。還車前先加滿油，再搭接駁車到航廈，20:00 前後報到、退稅。</p></div>
-    </div>
-    <div class="stop">
-      <div class="time">22:15</div>
-      <div class="s-body"><h4>CJU → TPE</h4><p>23:45 落地桃園。</p></div>
-    </div>
-  </article>
-  <div class="cake-note">
-    <b>關於慶生這天</b>
-    生日當天是 1/19，也就是回到台灣的隔天，所以提前到 1/17（日）晚上、濟州的最後一晚過。這晚車停飯店、走路去吃，可以放心喝一杯。飯店固定在濟州市兩晚不換房。
+  <p class="fine" style="text-align:center">手繪示意圖，位置是約略的。點圖上的地點會跳到那一天。</p>
+
+  <div class="sec"><h2>三天怎麼走</h2></div>
+  <div class="days">
+    <a class="dcard" href="#d1" data-go="d1"><div class="badge b1">D1<small>週六</small></div><div><h3>落地・泡湯補眠</h3><p>解酒湯 → 道頭睡眠艙 → 咸德海邊 → 東門市場</p></div></a>
+    <a class="dcard" href="#d2" data-go="d2"><div class="badge b2">D2<small>週日</small></div><div><h3>萬丈窟・海女・慶生</h3><p>萬丈窟 → 海女博物館 → 海女之家 → 黑豬肉</p></div></a>
+    <a class="dcard" href="#d3" data-go="d3"><div class="badge b3">D3<small>週一</small></div><div><h3>吉卜力一日・夜班機</h3><p>松堂童話村吉卜力展 → 道頭 → 22:15 返台</p></div></a>
   </div>
-</section>
-<section>
-  <div class="sec-head"><h2>預算估算</h2><div class="rule"></div></div>
-  <table>
-    <thead>
-      <tr><th>項目</th><th style="text-align:right">每人 NT$</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>來回機票<small>真航空 Jin Air 直飛，Skyscanner 2026/12/7 查到的最低價</small></td><td class="num">7,277</td></tr>
-      <tr><td>住宿 2 晚<small>濟州島海洋套房酒店，兩人分攤（原日期 Booking 報價 NT$5,278，改 1/16–17 後待重新查價）</small></td><td class="num">2,639</td></tr>
-      <tr><td>租車・油資・停車<small>樂天 Hyundai KONA 4WD 3 天 144,600 韓元（原報價，含全險零自負額），兩人分攤＋油資約 40,000、停車雜支約 10,000 韓元</small></td><td class="num">2,250</td></tr>
-      <tr><td>餐食 3 天<small>三天都是完整的三餐，含慶生晚餐</small></td><td class="num">4,000</td></tr>
-      <tr><td>門票<small>吉卜力展 22,000＋萬丈窟 4,000＋海女博物館 1,100，共 27,100 韓元</small></td><td class="num">620</td></tr>
-      <tr><td>吉卜力周邊・伴手禮<small>變數最大，龍貓店定價接近東京</small></td><td class="num">3,000</td></tr>
-      <tr><td>道頭海水公園<small>Day 1 汗蒸幕 14,000＋氧氣睡眠艙 10,000＋Day 3 桑拿 10,000 韓元（Day 3 不泡就省下）</small></td><td class="num">780</td></tr>
+
+  <div class="note pink"><b class="h">關於慶生</b>生日當天是 1/19，也就是回到台灣的隔天，所以提前到 1/17（日）晚上、濟州的最後一晚過。這晚車停飯店、走路去吃，可以放心喝一杯。</div>
+
+  <div class="sec"><h2>住宿</h2></div>
+  <div class="box">
+    <h3 style="font-size:1.1rem">濟州島海洋套房酒店</h3><p class="kr" lang="ko">오션스위츠 제주호텔・塔洞海邊</p>
+    <dl class="facts"><div><dt>入住</dt><dd>1/16–1/17 兩晚</dd></div><div><dt>評分</dt><dd>8.4／10</dd></div><div><dt>停車</dt><dd>免費室內</dd></div><div><dt>原日期報價</dt><dd>NT$5,278</dd></div></dl>
+    <div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%98%A4%EC%85%98%EC%8A%A4%EC%9C%84%EC%B8%A0%20%EC%A0%9C%EC%A3%BC%ED%98%B8%ED%85%94" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.booking.com/hotel/kr/ocean-suites-jeju-jeju.html" target="_blank" rel="noopener">Booking 訂房</a></div>
+  </div>
+
+  <div class="sec"><h2>預算估算</h2></div>
+  <div class="box">
+    <table>
+      <tr><td>來回機票<small>真航空直飛，Skyscanner 2026/12/7 最低價</small></td><td class="num">7,277</td></tr>
+      <tr><td>住宿 2 晚<small>兩人分攤；改 1/16–17 後待重新查價</small></td><td class="num">2,639</td></tr>
+      <tr><td>租車・油資・停車<small>樂天 KONA 4WD 3 天 144,600 韓元（原報價，含全險）＋油資約 40,000、停車約 10,000，兩人分攤</small></td><td class="num">2,250</td></tr>
+      <tr><td>餐食 3 天<small>含慶生晚餐</small></td><td class="num">4,000</td></tr>
+      <tr><td>門票<small>吉卜力展 22,000＋萬丈窟 4,000＋海女博物館 1,100 韓元</small></td><td class="num">620</td></tr>
+      <tr><td>吉卜力周邊・伴手禮<small>變數最大</small></td><td class="num">3,000</td></tr>
+      <tr><td>道頭海水公園<small>D1 汗蒸幕 14,000＋睡眠艙 10,000＋D3 桑拿 10,000 韓元</small></td><td class="num">780</td></tr>
       <tr><td>eSIM・雜支</td><td class="num">900</td></tr>
-      <tr class="total"><td>合計</td><td class="num">約 21,500</td></tr>
-    </tbody>
-  </table>
-  <p class="budget-note">韓元一律以 <b>1,000 韓元 ≈ NT$23</b> 換算。機票、門票、湯屋是實際報價換算；住宿與租車是原日期的報價，改期後要重新查；餐食、周邊、雜支是估算。比原本多出來的主要是餐食——新航班讓三天都變成完整的一天。<b>真航空台灣線的一般票含 15kg 託運＋10kg 手提</b>，但透過訂票平台買的特價票種可能不同，付款前看清楚行李額度。</p>
-</section>
-<section>
-  <div class="sec-head"><h2>還要訂什麼</h2><div class="rule"></div></div>
-  <p class="dday">距離出發還有 <b><span id="dday">—</span></b>，下面依「等下去會不會虧」排序。</p>
-
-  <div class="tier"><span class="tier-tag">現在</span>不可逆，或等下去只會變貴</div>
-  <ul class="todo">
-    <li><b>開機票・1/16–1/18</b><span>真航空 Jin Air 直飛：去程 1/16（六）02:45–06:05、回程 1/18（一）22:15–23:45，Skyscanner 最低每人 NT$7,277（2026/12/7 查）。<b>其他項目都要等機票確定才能訂</b>，位子賣掉就沒了。付款前確認兩件事：票種含不含 <b>15kg 託運</b>、退改票規則。去程是<b>週五深夜出門、週六凌晨起飛</b>，日期別選錯。</span></li>
-    <li><b>訂房・濟州島海洋套房酒店</b><span><b>改成 1/16–17 兩晚</b>（週六、週日），塔洞海邊，四星海景房（8.4 分、1,503 則評價）。原日期報價 NT$5,278，含週六夜可能略貴，重新查價。有免費室內停車場，走到黑豬肉一條街約 7 分鐘、東門市場 12 分鐘。<b>選免費取消就等於零風險卡位</b>。訂的時候順便問能不能提早入住或寄放行李。</span></li>
-  </ul>
-
-  <div class="tier mid"><span class="tier-tag">這個月</span>有數量或波次限制，但買錯可以退</div>
-  <ul class="todo">
-    <li><b>租車・1/16–1/18</b><span>樂天租車 Hyundai KONA 4WD（SUV），<b>1/16 07:00 取車、1/18 19:30 還車</b>，約 61 小時、以 3 天計。原報價 3 天 <b>144,600 韓元</b>（<b>含全險、車禍自負額 0 元</b>），改時段後重新報價。行李可放 <b>2 個 24 吋</b>。<br>　濟州 Auto House 全年無休、<b>06:00–23:00</b> 營業，清晨取車和晚上還車都在營業時間內；接駁車 06:00 起每 20 分鐘一班、07:00 後每 7–8 分鐘一班。取車時問全險有沒有涵蓋<b>輪胎、玻璃、車底盤</b>，這三項常被排除在外。<br>
-      　<a href="https://www.lotterentacar.net/hp/eng/reservation/index.do?areaFlag=6" target="_blank" rel="noopener">樂天租車官網・濟州預約頁</a>（右上角可切換繁體中文）／<a href="https://www.lotterentacar.net/hp/eng/carLife/jejuAuto.do" target="_blank" rel="noopener">濟州 Auto House 介紹</a><br>
-      　官網預約不用先付款，取車時現場刷卡。</span></li>
-    <li><b>吉卜力展門票</b><span>成人 22,000 韓元、國高中生 20,000、國小 17,000、學齡前 15,000。<b>是常時票、不綁日期</b>，先買好哪天去都能用，票期到 2027/7/11。<b>只收信用卡</b>，現場不能付現。早鳥是分波次的，這一波賣完就換下一波，越晚越沒折扣。<br>
-      　<a href="https://tickets.interpark.com/goods/26007290" target="_blank" rel="noopener">NOL Ticket 第三波早鳥 9 折</a>——使用期限到 2027/2/28，涵蓋這趟，NOL 獨家<br>
-      　<a href="https://nol.yanolja.com/ticket/products/26009468" target="_blank" rel="noopener">NOL Ticket 一般票</a>／<a href="https://www.popcondplay.com/reserve/view/72" target="_blank" rel="noopener">Popcorn D Play</a><br>
-      　訂後 7 天內取消全額退款；超過就收票價 10%。</span></li>
-  </ul>
-
-  <div class="tier late"><span class="tier-tag">行前一個月</span>太早做沒有意義</div>
-  <ul class="todo">
-    <li><b>國際駕照</b><span>監理站當場核發，文件備齊約半小時到一小時，規費 NT$250，效期三年。不會缺貨也不會漲價，所以不急——但要先去拍兩吋照片，別拖到出發前一週。<b>台灣駕照正本要一起帶去韓國</b>，只有國際駕照租不到車。</span></li>
-    <li><b>慶生晚餐訂位・1/17</b><span>豚香氣，+82 64-724-0228。餐廳通常只開放一個月內的訂位，太早打也沒用。出發前兩三週再訂，記得說是週日晚上。</span></li>
-    <li><b>桃園機場的深夜交通</b><span>去程 1/15（五）深夜出門、回程 1/18（一）23:45 落地，兩頭都是大眾運輸很少的時段。先決定開車停機場還是預約接送。</span></li>
-  </ul>
-</section>
-<section>
-  <div class="sec-head"><h2>要注意的事</h2><div class="rule"></div></div>
-  <div class="notes">
-    <p><b>一月是濟州最冷的月份。</b>均溫約 5°C，海風強、體感更低，偶爾下雪。東部海岸線一路毫無遮蔽，防風外套、手套、暖暖包要帶足。凍到受不了時，吉卜力展和萬丈窟都是可以躲的室內點。</p>
-    <p><b>去程是紅眼班機。</b>02:45 起飛、06:05 落地，機上睡不到兩小時。Day 1 上午排了泡湯補眠，整天只開一段 35 分鐘的路；還是很睏的話，咸德也可以跳過，在市區吃完午餐直接等入住。不要硬撐著開長途。</p>
-    <p><b>海女博物館週一休館。</b>所以東部一圈排在 Day 2（週日），不能跟 Day 3 對調。</p>
-    <p><b>吉卜力展排在最後一天，沒有隔天可以補。</b>松堂在內陸，下雪時路況比海邊差。週六晚上看一下週一的預報：如果會下雪，就把週日和週一對調——週日去吉卜力展，週一改走萬丈窟與海女之家，放棄週一休館的博物館。</p>
-    <p><b>冬季展場提早關門。</b>11–4 月吉卜力展場是 09:00–18:00、17:00 停止入場。Day 3 的排法 11:00 進場，時間很寬。</p>
-    <p><b>展期到 2027/7/11。</b>「吉卜力工作室展 in Jeju」不是二月底結束；二月底到期的是早鳥票的使用期限。成人現場一般票約 22,000 韓元為近期資訊，出發前再上售票平台確認一次。</p>
+      <tr class="total"><td>每人合計</td><td class="num">約 NT$21,500</td></tr>
+    </table>
   </div>
-</section>
-<section>
-  <div class="sec-head"><h2>圖片出處</h2><div class="rule"></div></div>
+  <p class="fine">以 1,000 韓元 ≈ NT$23 換算。住宿與租車是原日期報價，改期後要重新查；餐食、周邊、雜支是估算。</p>
+
+  <div class="sec"><h2>要注意的事</h2></div>
+  <div class="box notes">
+    <p><b>導航用 Naver Map。</b>在韓國開車，Google 地圖的路線導航不一定能用。出發前先裝好 Naver Map 並試開一次；每一站都放了 Naver 與 Google 兩個按鈕。</p>
+    <p><b>去程是紅眼班機。</b>機上睡不到兩小時，Day 1 上午排了泡湯補眠，整天只開一段 35 分鐘的路。不要硬撐著開長途。</p>
+    <p><b>一月是濟州最冷的月份。</b>均溫約 5°C，海風強，偶爾下雪。防風外套、手套、暖暖包帶足。</p>
+    <p><b>海女博物館週一休館。</b>所以東部一圈排在週日，不能跟 Day 3 對調。</p>
+    <p><b>吉卜力展在最後一天，沒有隔天可補。</b>松堂在內陸，下雪時路況較差。週六晚上看週一的預報：會下雪就把週日和週一對調，週日去吉卜力展，週一改走萬丈窟與海女之家，放棄博物館。</p>
+    <p><b>冬季展場提早關門。</b>11–4 月是 09:00–18:00、17:00 停止入場。展期到 2027/7/11；二月底到期的是早鳥票。</p>
+  </div>
+
+  <div class="sec"><h2>圖片出處</h2></div>
   <ul class="credits">
-    <li><b>海女</b> — David Lee，<a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a>，經 Wikimedia Commons</li>
-    <li><b>海女博物館</b> — Vanbasten 23，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a>，經 Wikimedia Commons</li>
-    <li><b>萬丈窟</b> — Gary Cycles，<a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a>，經 Wikimedia Commons</li>
-    <li><b>咸德海邊</b> — Thddbwnd，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a>，經 Wikimedia Commons</li>
-    <li><b>東門市場</b> — thddbwnd，<a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener" target="_blank">CC BY 3.0</a>，經 Wikimedia Commons</li>
-    <li><b>黑豬肉</b> — eommina，<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener" target="_blank">CC0</a>，經 Wikimedia Commons</li>
+    <li>海女 — David Lee，<a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a>，經 Wikimedia Commons</li>
+    <li>海女博物館 — Vanbasten 23，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a>，經 Wikimedia Commons</li>
+    <li>萬丈窟 — Gary Cycles，<a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener" target="_blank">CC BY 2.0</a>，經 Wikimedia Commons</li>
+    <li>咸德海邊 — Thddbwnd，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a>，經 Wikimedia Commons</li>
+    <li>東門市場 — thddbwnd，<a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener" target="_blank">CC BY 3.0</a>，經 Wikimedia Commons</li>
+    <li>黑豬肉 — eommina，<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener" target="_blank">CC0</a>，經 Wikimedia Commons</li>
   </ul>
+  <footer>濟州吉卜力三日・2027.01.16–18</footer>
 </section>
-<footer>
-  <div class="mark">～</div>
-  濟州吉卜力三日．2027.01.16–18
-</footer>
+
+<section class="panel" id="d1" data-date="2027-01-16">
+  <div class="dhead b1"><div class="k">DAY 1 ・ 1/16（六）</div><h2>落地・泡湯補眠</h2><p>凌晨班機、清晨落地。今天不排遠路：熱湯、泡湯補眠、最近的海邊，傍晚回市區。</p>
+    <div class="meta"><span>開車約 1 小時 30 分</span><span>晚上走路吃飯</span></div></div>
+  <ol class="tl"><li class="stop" data-t="06:05">
+<div class="st-time">06:05</div>
+<div class="st-card">
+<h3>濟州機場・取車<span class="tag ">抵達</span></h3>
+<p class="desc">入境、領行李，出航廈搭樂天租車的免費接駁車，5–10 分鐘到 Auto House。抓 07:00 前後開上路。</p>
+<dl class="facts"><div><dt>營業所</dt><dd>06:00–23:00</dd></div><div><dt>接駁車</dt><dd>06:00 起每 20 分</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<ul><li>國際駕照、台灣駕照正本、護照、信用卡四樣一起拿出來</li><li>取車時問全險有沒有涵蓋輪胎、玻璃、車底盤</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EB%A0%8C%ED%84%B0%EC%B9%B4%20%EC%A0%9C%EC%A3%BC%EC%98%A4%ED%86%A0%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%A1%AF%EB%8D%B0%EB%A0%8C%ED%84%B0%EC%B9%B4%20%EC%A0%9C%EC%A3%BC%EC%98%A4%ED%86%A0%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">Google 地圖</a><a class="btn" href="https://www.lotterentacar.net/hp/eng/carLife/jejuAuto.do" target="_blank" rel="noopener">樂天租車</a></div>
+</div></li><li class="stop" data-t="07:20">
+<div class="st-time">07:20</div>
+<div class="st-card">
+<h3>宇進解酒湯<span class="tag ">早餐</span></h3>
+<p class="kr" lang="ko">우진해장국</p>
+<p class="desc">取車後開進市區約 10 分鐘。紅眼班機落地後的第一碗熱湯，招牌是蕨菜解酒湯，濃稠帶點藥膳感。</p>
+<dl class="facts"><div><dt>營業</dt><dd>06:00–22:00</dd></div><div><dt>公休</dt><dd>無</dd></div><div><dt>每人</dt><dd>1–2 萬韓元</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="08:30">
+<div class="st-time">08:30</div>
+<div class="st-card">
+<h3>道頭海水公園<span class="tag mint">泡湯補眠</span></h3>
+<p class="kr" lang="ko">도두해수파크</p>
+<p class="desc">開車約 15 分鐘，在機場旁。先泡海水湯，再到 3 樓的<b>氧氣睡眠艙</b>補眠，一人一間、可上鎖。睡飽再開車，待到 11 點左右。</p>
+<dl class="facts"><div><dt>汗蒸幕</dt><dd>14,000 韓元</dd></div><div><dt>睡眠艙</dt><dd>10,000 韓元</dd></div><div><dt>押金</dt><dd>10,000（退還）</dd></div><div><dt>營業</dt><dd>24 小時</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<ul><li>睡眠艙限汗蒸幕票使用，所以買汗蒸幕票，不是桑拿票</li><li>鑰匙在 1 樓櫃台領；進出都要帶，門鎖上要另外付費</li><li>男女分房、一人一間，兩個人各租一間</li><li>入室起最長 20 小時</li><li>喝過酒不能用；心臟病、高血壓、糖尿病、孕婦不開放</li><li>官網沒寫要不要預約、有幾間，到櫃台先問；滿了就改躺休息區</li><li>裸湯、男女分開，不用帶泳衣</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%8F%84%EB%91%90%ED%95%B4%EC%88%98%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EB%91%90%ED%95%B4%EC%88%98%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">Google 地圖</a><a class="btn" href="https://seawaterpark.com/charge" target="_blank" rel="noopener">價目表</a><a class="btn" href="https://seawaterpark.com/caqsule" target="_blank" rel="noopener">睡眠艙說明</a></div>
+</div></li><li class="stop" data-t="11:50">
+<div class="st-time">11:50</div>
+<div class="st-card">
+<h3>咸德海邊<span class="tag ">午餐・散步</span></h3>
+<p class="kr" lang="ko">함덕해수욕장</p>
+<p class="desc">往東約 35 分鐘，是今天唯一的一段路。青綠色淺灣配白沙，海邊一排餐廳與咖啡店，現場挑一家吃午餐、看海。</p>
+<img class="ph" src="assets/hamdeok.jpg" alt="咸德海邊的青綠色淺灣與白色沙灘" loading="lazy" decoding="async">
+<details><summary>細節與提醒</summary>
+<ul><li>一月風大就待在室內看，不用勉強下去</li><li>還是很睏就跳過這站，在市區吃完午餐等入住</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="14:30">
+<div class="st-time">14:30</div>
+<div class="st-card">
+<h3>飯店入住・午睡<span class="tag ">住宿</span></h3>
+<p class="kr" lang="ko">오션스위츠 제주호텔</p>
+<p class="desc">咸德回塔洞約 25 分鐘。濟州島海洋套房酒店，入住後睡個午覺，傍晚再出門。</p>
+<dl class="facts"><div><dt>停車</dt><dd>免費室內</dd></div><div><dt>到東門市場</dt><dd>走路 12 分</dd></div><div><dt>到黑豬肉街</dt><dd>走路 7 分</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%98%A4%EC%85%98%EC%8A%A4%EC%9C%84%EC%B8%A0%20%EC%A0%9C%EC%A3%BC%ED%98%B8%ED%85%94" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ocean%20Suites%20Jeju%20Hotel" target="_blank" rel="noopener">Google 地圖</a><a class="btn" href="https://www.booking.com/hotel/kr/ocean-suites-jeju-jeju.html" target="_blank" rel="noopener">Booking</a></div>
+</div></li><li class="stop" data-t="17:30">
+<div class="st-time">17:30</div>
+<div class="st-card">
+<h3>東門傳統市場</h3>
+<p class="kr" lang="ko">동문재래시장</p>
+<p class="desc">飯店走路約 12 分鐘。橘子、乾貨、伴手禮先逛一輪，到的時間剛好接上夜市開張。</p>
+<img class="ph" src="assets/dongmun.jpg" alt="東門市場攤位上堆滿的濟州橘子與水果" loading="lazy" decoding="async">
+<dl class="facts"><div><dt>日市</dt><dd>08:00–21:00</dd></div><div><dt>夜市</dt><dd>18:00 起</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EB%8F%99%EB%AC%B8%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%AC%B8%EC%9E%AC%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="19:00">
+<div class="st-time">19:00</div>
+<div class="st-card">
+<h3>濟州宮書體<span class="tag ">晚餐</span></h3>
+<p class="kr" lang="ko">제주 궁서체</p>
+<p class="desc">飯店走路 8 分鐘。烤白帶魚與白帶魚釜飯，十幾樣小菜配石鍋一起上桌，靠窗看得到海。吃完早點睡。</p>
+<dl class="facts"><div><dt>營業</dt><dd>10:00–22:00</dd></div><div><dt>公休</dt><dd>無</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EA%B6%81%EC%84%9C%EC%B2%B4%20%EC%A0%9C%EC%A3%BC%20%ED%83%91%EB%8F%99" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%20%EA%B6%81%EC%84%9C%EC%B2%B4%20%ED%83%91%EB%8F%99%EB%A1%9C11%EA%B8%B8" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li></ol>
+  <div class="bed">今晚住 <b>濟州島海洋套房酒店</b>・第 1 晚</div>
+  <div class="daynav"><a class="btn" href="#home" data-go="home">← 總覽</a><a class="btn nav" href="#d2" data-go="d2">Day 2 →</a></div>
+</section>
+
+<section class="panel" id="d2" data-date="2027-01-17">
+  <div class="dhead b2"><div class="k">DAY 2 ・ 1/17（日）</div><h2>萬丈窟・海女・慶生</h2><p>睡飽的第二天往東走一圈：熔岩洞、海女博物館、海女現撈的午餐，傍晚回市區慶生。</p>
+    <div class="meta"><span>開車約 2 小時 45 分</span><span>晚餐記得訂位</span></div></div>
+  <ol class="tl"><li class="stop" data-t="08:00">
+<div class="st-time">08:00</div>
+<div class="st-card">
+<h3>恩熙家解酒湯・本店<span class="tag ">早餐</span></h3>
+<p class="kr" lang="ko">은희네해장국 본점</p>
+<p class="desc">飯店開車 5 分鐘，方向往東，吃完直接上路。牛肉湯頭濃，跟昨天的蕨菜解酒湯完全不同。</p>
+<dl class="facts"><div><dt>營業</dt><dd>06:00–15:00</dd></div><div><dt>公休</dt><dd>週四</dd></div><div><dt>每人</dt><dd>1–2 萬韓元</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%9D%80%ED%9D%AC%EB%84%A4%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EB%B3%B8%EC%A0%90%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%9D%80%ED%9D%AC%EB%84%A4%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EB%B3%B8%EC%A0%90%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="09:30">
+<div class="st-time">09:30</div>
+<div class="st-card">
+<h3>萬丈窟<span class="tag mint">世界自然遺產</span></h3>
+<p class="kr" lang="ko">만장굴</p>
+<p class="desc">往東約 40 分鐘，趕在週日人潮前進洞。開放段約 1 公里，來回一小時，尾端是 7.6 公尺高的熔岩石柱。洞內恆溫，比外面暖。</p>
+<img class="ph" src="assets/manjanggul.jpg" alt="萬丈窟熔岩洞內部，照明燈沿著寬闊的熔岩通道往深處延伸" loading="lazy" decoding="async">
+<dl class="facts"><div><dt>營業</dt><dd>09:00–18:00</dd></div><div><dt>入場截止</dt><dd>17:00</dd></div><div><dt>門票</dt><dd>4,000 韓元</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<ul><li>每月第一個週三公休（1 月是 1/6，不影響）</li><li>地面濕滑不平，穿好走的鞋</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%A7%8C%EC%9E%A5%EA%B5%B4" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%A7%8C%EC%9E%A5%EA%B5%B4" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="11:15">
+<div class="st-time">11:15</div>
+<div class="st-card">
+<h3>濟州海女博物館<span class="tag mint">海女文化</span></h3>
+<p class="kr" lang="ko">해녀박물관</p>
+<p class="desc">往東約 25 分鐘。常設展在一二樓，紀錄片有中文，還有實物大的海女火塘復原。慢慢逛 1–2 小時。</p>
+<img class="ph" src="assets/haenyeo-museum.jpg" alt="濟州海女博物館的圓形建築外觀與前庭草地" loading="lazy" decoding="async">
+<dl class="facts"><div><dt>營業</dt><dd>09:00–18:00</dd></div><div><dt>售票截止</dt><dd>17:00</dd></div><div><dt>公休</dt><dd>週一</dd></div><div><dt>門票</dt><dd>1,100 韓元</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<ul><li>週一休館，所以只能排今天</li><li>海女文化 2016 年列入 UNESCO 非物質文化遺產</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%ED%95%B4%EB%85%80%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%ED%95%B4%EB%85%80%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="13:00">
+<div class="st-time">13:00</div>
+<div class="st-card">
+<h3>吾照海女之家<span class="tag ">午餐</span></h3>
+<p class="kr" lang="ko">오조해녀의집</p>
+<p class="desc">往南 14 分鐘。剛看完海女的故事，接著吃她們撈上來的東西。招牌鮑魚粥 12,000 韓元，另有海螺、海參、章魚。</p>
+<img class="ph" src="assets/haenyeo.jpg" alt="海女穿著潛水衣，抱著網袋與橘色浮球從海邊上岸" loading="lazy" decoding="async">
+<dl class="facts"><div><dt>營業</dt><dd>07:00–18:00</dd></div><div><dt>公休</dt><dd>無</dd></div><div><dt>每人</dt><dd>1–2 萬韓元</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%98%A4%EC%A1%B0%ED%95%B4%EB%85%80%EC%9D%98%EC%A7%91" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EC%A1%B0%ED%95%B4%EB%85%80%EC%9D%98%EC%A7%91" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="14:45">
+<div class="st-time">14:45</div>
+<div class="st-card">
+<h3>月汀里海邊<span class="tag soft">想停再停</span></h3>
+<p class="kr" lang="ko">월정리해변</p>
+<p class="desc">回程沿北海岸往西約 35 分鐘。整排面海的咖啡店，挑一家坐一小時。累了就跳過，直接回飯店。</p>
+<details><summary>細節與提醒</summary>
+<ul><li>月汀里回塔洞約 50 分鐘，16:45 前後到飯店休息</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%9B%94%EC%A0%95%EB%A6%AC%ED%95%B4%EB%B3%80" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%9B%94%EC%A0%95%EB%A6%AC%ED%95%B4%EB%B3%80" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="19:00">
+<div class="st-time">19:00</div>
+<div class="st-card">
+<h3>豚香氣<span class="tag pink">慶生晚餐</span></h3>
+<p class="kr" lang="ko">돈향기</p>
+<p class="desc">飯店走路 7 分鐘，黑豬肉街上評價最好的一家。店員桌邊代烤、有中文服務。車停飯店，可以配橘子燒酒或橘子馬格利。</p>
+<img class="ph" src="assets/blackpork.jpg" alt="炭火烤網上的厚切五花與梅花豬肉" loading="lazy" decoding="async">
+<dl class="facts"><div><dt>營業</dt><dd>11:00–22:40</dd></div><div><dt>公休</dt><dd>無</dd></div><div><dt>每人</dt><dd>2–3 萬韓元</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<ul><li>週日晚上，出發前兩三週先訂位</li><li>附蒸蛋、泡菜湯、蕎麥冷麵，烤鮑魚評價也好</li><li>同街備選：Top Bupyeong、大豚</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%8F%88%ED%96%A5%EA%B8%B0%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%88%ED%96%A5%EA%B8%B0%20%EC%A0%9C%EC%A3%BC%20%EA%B4%80%EB%8D%95%EB%A1%9C15%EA%B8%B8" target="_blank" rel="noopener">Google 地圖</a><a class="btn" href="tel:+82647240228">打電話</a></div>
+</div></li></ol>
+  <div class="bed">今晚住 <b>濟州島海洋套房酒店</b>・第 2 晚</div>
+  <div class="daynav"><a class="btn" href="#d1" data-go="d1">← Day 1</a><a class="btn nav" href="#d3" data-go="d3">Day 3 →</a></div>
+</section>
+
+<section class="panel" id="d3" data-date="2027-01-18">
+  <div class="dhead b3"><div class="k">DAY 3 ・ 1/18（一）</div><h2>吉卜力一日・夜班機</h2><p>整趟的主場，排在人最少的週一。22:15 的飛機，整個白天只放這一站，慢慢逛。</p>
+    <div class="meta"><span>開車約 1 小時 50 分</span><span>行李放後車廂</span><span>20:00 到機場</span></div></div>
+  <ol class="tl"><li class="stop" data-t="09:30">
+<div class="st-time">09:30</div>
+<div class="st-card">
+<h3>早餐・退房</h3>
+<p class="desc">今天不用趕，睡飽再出門，10:00 前後退房。喜歡哪家解酒湯就再吃一次，或在飯店吃（一人 24,000 韓元）。</p>
+<details><summary>細節與提醒</summary>
+<ul><li>行李全部上車，<b>放後車廂、不要留在座位上</b>，今天一路帶到機場</li></ul>
+</details>
+</div></li><li class="stop" data-t="11:00">
+<div class="st-time">11:00</div>
+<div class="st-card">
+<h3>松堂童話村＋吉卜力展<span class="tag mint">主場 5 小時</span></h3>
+<p class="kr" lang="ko">제주동화마을・스튜디오 지브리展</p>
+<p class="desc">往東約 50 分鐘，今天只有這一站。官方「吉卜力工作室展 in Jeju」在園區的童話藝術中心。園區免費入場、免費停車。</p>
+<dl class="facts"><div><dt>展場（冬季）</dt><dd>09:00–18:00</dd></div><div><dt>入場截止</dt><dd>17:00</dd></div><div><dt>展場門票</dt><dd>22,000 韓元</dd></div><div><dt>付款</dt><dd>只收信用卡</dd></div></dl>
+<details><summary>細節與提醒</summary>
+<p><b>11:00</b> 先進展場（官方建議 90 分鐘，上午人最少）→ <b>12:30</b> 園區午餐 → 下午逛園區、挑周邊 → <b>16:30</b> 離開。</p>
+<ul><li>龍貓專賣店：定價接近東京，預算容易破表</li><li>魔女宅急便 Corico 咖啡：外帶一杯邊走邊喝</li><li>全韓最大 Starbucks Reserve：冷到受不了時躲進去</li><li>走不動可搭觀光小火車（成人 6,000 韓元）</li><li>展覽影像受版權保護，這站不放照片</li></ul>
+</details>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EB%8F%99%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%ED%99%94%EB%A7%88%EC%9D%84%20%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="17:15">
+<div class="st-time">17:15</div>
+<div class="st-card">
+<h3>道頭海水公園<span class="tag soft">想泡再泡</span></h3>
+<p class="kr" lang="ko">도두해수파크</p>
+<p class="desc">往西約 45 分鐘，就在機場旁。上夜班機前泡一下、換套乾淨衣服。只泡湯買桑拿票，抓一小時。不想泡就把時間留給晚餐。</p>
+<dl class="facts"><div><dt>桑拿</dt><dd>10,000 韓元</dd></div><div><dt>營業</dt><dd>24 小時</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%8F%84%EB%91%90%ED%95%B4%EC%88%98%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EB%91%90%ED%95%B4%EC%88%98%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">Google 地圖</a></div>
+</div></li><li class="stop" data-t="18:40">
+<div class="st-time">18:40</div>
+<div class="st-card">
+<h3>晚餐</h3>
+<p class="desc">道頭洞一帶或機場周邊簡單吃。等一下要開車還車，這餐不喝酒。</p>
+</div></li><li class="stop" data-t="19:30">
+<div class="st-time">19:30</div>
+<div class="st-card">
+<h3>還車・往機場</h3>
+<p class="desc">到樂天 Auto House 約 5–10 分鐘。<b>還車前先加滿油</b>，再搭接駁車到航廈，20:00 前後報到、退稅。</p>
+<dl class="facts"><div><dt>營業所</dt><dd>到 23:00</dd></div><div><dt>末班接駁</dt><dd>22:40</dd></div></dl>
+<div class="btns"><a class="btn nav" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EB%A0%8C%ED%84%B0%EC%B9%B4%20%EC%A0%9C%EC%A3%BC%EC%98%A4%ED%86%A0%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">Naver 地圖</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%A1%AF%EB%8D%B0%EB%A0%8C%ED%84%B0%EC%B9%B4%20%EC%A0%9C%EC%A3%BC%EC%98%A4%ED%86%A0%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener">Google 地圖</a><a class="btn" href="https://www.lotterentacar.net/hp/eng/carLife/jejuAuto.do" target="_blank" rel="noopener">樂天租車</a></div>
+</div></li><li class="stop" data-t="22:15">
+<div class="st-time">22:15</div>
+<div class="st-card">
+<h3>CJU → TPE<span class="tag ">返台</span></h3>
+<p class="desc">真航空直飛 2 小時 30 分，23:45 落地桃園。</p>
+</div></li></ol>
+  <div class="note mint"><b class="h">如果週一會下雪</b>週六晚上看預報。會下雪就把 Day 2 和 Day 3 對調：週日去吉卜力展，週一改走萬丈窟與海女之家。</div>
+  <div class="daynav"><a class="btn" href="#d2" data-go="d2">← Day 2</a><a class="btn" href="#list" data-go="list">清單 →</a></div>
+</section>
+
+<section class="panel" id="list">
+  <div class="dhead" style="background:var(--pearl)"><div class="k">CHECKLIST</div><h2>還要訂什麼</h2><p>依「等下去會不會虧」排序。打勾會記在這支手機上。</p>
+    <div class="prog"><i id="prog"></i></div><p id="progtxt" style="font-size:.82rem"></p></div>
+
+  <div class="tier"><b>現在</b>不可逆，或等下去只會變貴</div>
+  <ul class="todo">
+    <li><label><input type="checkbox" data-k="flight">開機票・1/16–1/18</label><div class="d">真航空直飛：去程 1/16（六）02:45–06:05、回程 1/18（一）22:15–23:45，Skyscanner 最低每人 NT$7,277（2026/12/7 查）。付款前確認票種含不含 <b>15kg 託運</b>與退改規則。去程是<b>週五深夜出門、週六凌晨起飛</b>，日期別選錯。</div></li>
+    <li><label><input type="checkbox" data-k="hotel">訂房・海洋套房酒店</label><div class="d"><b>1/16–17 兩晚</b>（週六、週日）。原日期報價 NT$5,278，含週六夜可能略貴，重新查價。選免費取消。順便問能不能提早入住或寄放行李。<br><a href="https://www.booking.com/hotel/kr/ocean-suites-jeju-jeju.html" target="_blank" rel="noopener">Booking 訂房頁 →</a></div></li>
+  </ul>
+  <div class="tier t2"><b>這個月</b>有數量或波次限制，但買錯可以退</div>
+  <ul class="todo">
+    <li><label><input type="checkbox" data-k="car">租車・樂天 KONA 4WD</label><div class="d"><b>1/16 07:00 取車、1/18 19:30 還車</b>，約 61 小時、以 3 天計。原報價 144,600 韓元（含全險、自負額 0），改時段後重新報價。官網預約不用先付款，取車時現場刷卡。行李可放 2 個 24 吋。<br><a href="https://www.lotterentacar.net/hp/eng/reservation/index.do?areaFlag=6" target="_blank" rel="noopener">樂天租車・濟州預約頁 →</a>（可切換繁體中文）</div></li>
+    <li><label><input type="checkbox" data-k="ghibli">吉卜力展門票</label><div class="d">成人 22,000 韓元，<b>常時票、不綁日期</b>，票期到 2027/7/11。只收信用卡。訂後 7 天內取消全額退，之後收 10%。<br><a href="https://tickets.interpark.com/goods/26007290" target="_blank" rel="noopener">NOL 第三波早鳥 9 折 →</a>（使用期限 2027/2/28）<br><a href="https://nol.yanolja.com/ticket/products/26009468" target="_blank" rel="noopener">NOL 一般票 →</a>　<a href="https://www.popcondplay.com/reserve/view/72" target="_blank" rel="noopener">Popcorn D Play →</a></div></li>
+  </ul>
+  <div class="tier t3"><b>行前一個月</b>太早做沒有意義</div>
+  <ul class="todo">
+    <li><label><input type="checkbox" data-k="idp">國際駕照</label><div class="d">監理站當場核發，規費 NT$250，要兩吋照片。<b>台灣駕照正本要一起帶去韓國</b>。</div></li>
+    <li><label><input type="checkbox" data-k="dinner">慶生晚餐訂位・1/17</label><div class="d">豚香氣，出發前兩三週再訂，說是週日晚上 19:00、兩位。<br><a href="tel:+82647240228">+82 64-724-0228</a></div></li>
+    <li><label><input type="checkbox" data-k="navi">裝 Naver Map 並試開</label><div class="d">在韓國開車導航用它。出發前先裝好、設成中文或英文介面，試搜「만장굴」確認能導航。</div></li>
+    <li><label><input type="checkbox" data-k="tpe">桃園機場的深夜交通</label><div class="d">去程 1/15（五）深夜出門、回程 1/18（一）23:45 落地，兩頭大眾運輸都很少。先決定開車停機場還是預約接送。</div></li>
+    <li><label><input type="checkbox" data-k="esim">eSIM・換韓元</label><div class="d">吉卜力展只收信用卡；市場與小店備一點現金。</div></li>
+  </ul>
+  <div class="daynav" style="margin-top:18px"><a class="btn" href="#home" data-go="home">← 回總覽</a></div>
+</section>
+
 </div>
+
+<nav class="tabs" aria-label="分頁"><div>
+  <a href="#home" data-go="home" class="on"><strong>總覽</strong>地圖・預算</a>
+  <a href="#d1" data-go="d1"><strong>D1</strong>1/16 六</a>
+  <a href="#d2" data-go="d2"><strong>D2</strong>1/17 日</a>
+  <a href="#d3" data-go="d3"><strong>D3</strong>1/18 一</a>
+  <a href="#list" data-go="list"><strong>清單</strong>待訂</a>
+</div></nav>
+
 <script>
 (function(){
-  var el=document.getElementById('dday'); if(!el) return;
-  var go=new Date(2027,0,16), now=new Date();
-  var d=Math.ceil((go-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/86400000);
-  el.textContent = d>0 ? (d+' 天（約 '+(Math.round(d/30.44*10)/10)+' 個月）') : (d===0 ? '今天出發' : '已經出發');
-})();
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script>
-(function(){
-  var C={1:'#8981C2',2:'#C28FA6',3:'#6F8C7C',0:'#6D93C8'};
-  var SPOTS=[
-    {d:0,i:'\u2708',n:'濟州國際機場',t:'DAY 1 抵達／DAY 3 還車',la:33.50707,ln:126.49164,q:'제주국제공항',x:'清晨入境取車，也是最後一晚還車的地方。'},
-    {d:0,i:'\u2302',n:'濟州島海洋套房酒店',t:'住宿・兩晚',la:33.51823,ln:126.52317,q:'Ocean Suites Jeju Hotel',x:'塔洞海邊，免費室內停車，走到黑豬肉一條街約 7 分鐘。'},
-    {d:1,i:'1',n:'道頭海水公園',t:'DAY 1・08:30',la:33.50848,ln:126.47134,q:'도두해수파크',x:'海水湯＋汗蒸幕，24 小時營業。紅眼班機後在這裡泡湯，到氧氣睡眠艙補眠。'},
-    {d:1,i:'2',n:'咸德海邊',t:'DAY 1・11:50',la:33.54319,ln:126.66988,q:'함덕해수욕장',x:'白沙淺灣，午餐與散步。'},
-    {d:1,i:'3',n:'東門傳統市場',t:'DAY 1・17:30',la:33.51224,ln:126.52759,q:'동문재래시장',x:'開到 21:00。橘子、乾貨、伴手禮，夜市 18:00 起。'},
-    {d:2,i:'1',n:'萬丈窟',t:'DAY 2・09:30',la:33.52927,ln:126.77166,q:'만장굴',x:'世界自然遺產熔岩洞，入場 17:00 截止。'},
-    {d:2,i:'2',n:'濟州海女博物館',t:'DAY 2・11:15',la:33.52358,ln:126.86342,q:'해녀박물관',x:'9:00–18:00、週一休館。慢慢逛約 1–2 小時。'},
-    {d:2,i:'3',n:'月汀里海邊',t:'DAY 2・14:45・想停再停',la:33.5565,ln:126.7958,q:'월정리해변',x:'回程路上的面海咖啡街。'},
-    {d:2,i:'4',n:'黑豬肉一條街',t:'DAY 2・19:00・慶生',la:33.51584,ln:126.52687,q:'제주 흑돼지거리',x:'飯店走路就到。週日晚上先訂位比較穩。'},
-    {d:3,i:'1',n:'松堂童話村＋吉卜力展',t:'DAY 3・11:00・主場',la:33.47431,ln:126.77716,q:'동화마을 아트센터',x:'官方吉卜力展在園區內的童話藝術中心，冬季 17:00 停止入場。'},
-    {d:3,i:'2',n:'道頭海水公園',t:'DAY 3・17:15・想泡再泡',la:33.50848,ln:126.47534,q:'도두해수파크',x:'上夜班機前泡一下，離機場 5 分鐘。'}
-  ];
-  var base={
-    map:L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-      {maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}),
-    sat:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-      {maxZoom:18,attribution:'Tiles &copy; Esri'})
-  };
-  var map=L.map('map',{scrollWheelZoom:false,layers:[base.map]});
-  var cur='map', layer=L.layerGroup().addTo(map);
-
-  function esc(v){return String(v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-  function draw(day){
-    layer.clearLayers();
-    var pts=[];
-    SPOTS.forEach(function(s){
-      if(day!=='all' && s.d!==0 && s.d!==Number(day)) return;
-      var col=C[s.d];
-      var m=L.marker([s.la,s.ln],{icon:L.divIcon({className:'',iconSize:[26,26],iconAnchor:[13,13],popupAnchor:[0,-14],
-        html:'<div class="pin" style="border:2.5px solid '+col+'">'+s.i+'</div>'})});
-      m.bindPopup('<div class="pop"><h5>'+esc(s.n)+'</h5><span class="t">'+esc(s.t)+'</span><p>'+esc(s.x)+
-        '</p><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.q)+
-        '" target="_blank" rel="noopener">\u5728 Google \u5730\u5716\u958B\u555F \u2192</a></div>');
-      layer.addLayer(m); pts.push([s.la,s.ln]);
-    });
-    if(pts.length) map.fitBounds(L.latLngBounds(pts),{padding:[45,45],maxZoom:12});
+  var doc=document, root=doc.documentElement; root.classList.add('js');
+  var ids=['home','d1','d2','d3','list'];
+  function kst(){ // 目前的韓國時間
+    try{var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+      p.forEach(function(x){o[x.type]=x.value;}); return {d:o.year+'-'+o.month+'-'+o.day,t:(o.hour==='24'?'00':o.hour)+':'+o.minute};}catch(e){return null;}
   }
-  draw('all');
-
-  function seg(id,fn){
-    var box=document.getElementById(id);
-    box.addEventListener('click',function(e){
-      var b=e.target.closest('button'); if(!b) return;
-      [].forEach.call(box.querySelectorAll('button'),function(x){x.classList.remove('on');});
-      b.classList.add('on'); fn(b);
-    });
+  function show(id,scroll){
+    if(ids.indexOf(id)<0) id='home';
+    ids.forEach(function(k){doc.getElementById(k).classList.toggle('on',k===id);});
+    [].forEach.call(doc.querySelectorAll('.tabs a'),function(a){a.classList.toggle('on',a.dataset.go===id);});
+    if(scroll!==false) window.scrollTo(0,0);
   }
-  seg('dayFilter',function(b){draw(b.dataset.day);});
-  seg('layerToggle',function(b){
-    var k=b.dataset.layer; if(k===cur) return;
-    map.removeLayer(base[cur]); base[k].addTo(map); cur=k;
+  doc.addEventListener('click',function(ev){
+    var a=ev.target.closest('[data-go]'); if(!a) return;
+    ev.preventDefault(); show(a.dataset.go);
+    try{history.replaceState(null,'','#'+a.dataset.go);}catch(e){}
   });
+  var now=kst(), start=(location.hash||'').slice(1), today=null;
+  if(now){ [].forEach.call(doc.querySelectorAll('.panel[data-date]'),function(p){ if(p.dataset.date===now.d) today=p; }); }
+  show(start|| (today?today.id:'home'), false);
+  if(today){ // 旅行當天：標出現在這一站
+    var stops=today.querySelectorAll('.stop'), cur=null;
+    [].forEach.call(stops,function(s){ if(s.dataset.t<=now.t) cur=s; });
+    [].forEach.call(stops,function(s){ if(cur && s!==cur && s.dataset.t<cur.dataset.t) s.classList.add('past'); });
+    if(cur){ cur.classList.add('now'); if(!start) setTimeout(function(){cur.scrollIntoView({block:'center'});},60); }
+  }
+  // 倒數
+  var el=doc.getElementById('dday'), chip=doc.getElementById('ddaychip');
+  var n0=new Date(), d=Math.ceil((new Date(2027,0,16)-new Date(n0.getFullYear(),n0.getMonth(),n0.getDate()))/86400000);
+  if(d>0) el.textContent=d+' 天'; else if(d>=-2) chip.innerHTML='旅行中・<b>Day '+(1-d)+'</b>'; else chip.textContent='旅行結束，歡迎回家';
+  // 清單
+  var KEY='jeju2027-todo', st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){}
+  var boxes=doc.querySelectorAll('.todo input');
+  function paint(){
+    var c=0; [].forEach.call(boxes,function(b){b.checked=!!st[b.dataset.k]; b.closest('li').classList.toggle('done',b.checked); if(b.checked)c++;});
+    doc.getElementById('prog').style.width=(c/boxes.length*100)+'%';
+    doc.getElementById('progtxt').textContent='完成 '+c+'／'+boxes.length;
+  }
+  [].forEach.call(boxes,function(b){b.addEventListener('change',function(){st[b.dataset.k]=b.checked; try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){} paint();});});
+  paint();
 })();
 </script>
 </body>
